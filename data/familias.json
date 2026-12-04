@@ -778,5 +778,223 @@
     "revit": "2026",
     "peso": 2539520,
     "galeria": []
+  },
+  {
+    "id": "interruptor-triple-horizontal",
+    "nombre": "Interruptor triple negro horizontal",
+    "codigo": "Triple_Switch_Black_Horizontal",
+    "archivo": "familias/electrico/Triple_Switch_Black_Horizontal.rfa",
+    "imagen": "imagenes/producto/interruptor-triple-horizontal.png",
+    "resumen": "Placa negra de tres teclas con puntos LED, 120 × 80 mm.",
+    "medidas": [
+      [
+        "Placa",
+        "120 × 80 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Width / Height",
+        "Tamaño de la placa (tipo)"
+      ],
+      [
+        "Depth",
+        "Profundidad (tipo)"
+      ],
+      [
+        "Rocker Length / Gap",
+        "Teclas (tipo)"
+      ],
+      [
+        "Frame Border / Margin",
+        "Marco (tipo)"
+      ],
+      [
+        "LED Spacing / Offset",
+        "Puntos LED (tipo)"
+      ],
+      [
+        "Bevel",
+        "Bisel (tipo)"
+      ]
+    ],
+    "categoria": "Eléctrico",
+    "categoriaRevit": "Aparatos eléctricos",
+    "parametrica": true,
+    "materiales": [],
+    "descripcion": "Placa negra de tres teclas con puntos LED, 120 × 80 mm. Familia propia basada en plano de trabajo; en el hotel va en la cabecera (junto a cada cama), en el hall de entrada y en el baño, en las mismas posiciones del modelo de redes.",
+    "uso": "Basada en plano de trabajo: colocar sobre la cara visible del muro (pintura, panel de cabecera o enchape) eligiendo \"Colocar en cara\".",
+    "revit": "2026",
+    "peso": 585728,
+    "galeria": []
+  },
+  {
+    "id": "interruptor-triple-vertical",
+    "nombre": "Interruptor triple negro vertical",
+    "codigo": "Triple_Switch_Black_Vertical",
+    "archivo": "familias/electrico/Triple_Switch_Black_Vertical.rfa",
+    "imagen": "imagenes/producto/interruptor-triple-vertical.png",
+    "resumen": "Placa negra de tres teclas con puntos LED, 80 × 120 mm.",
+    "medidas": [
+      [
+        "Placa",
+        "80 × 120 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Width / Height",
+        "Tamaño de la placa (tipo)"
+      ],
+      [
+        "Depth",
+        "Profundidad (tipo)"
+      ],
+      [
+        "Rocker Length / Gap",
+        "Teclas (tipo)"
+      ],
+      [
+        "Frame Border / Margin",
+        "Marco (tipo)"
+      ],
+      [
+        "LED Spacing / Offset",
+        "Puntos LED (tipo)"
+      ],
+      [
+        "Bevel",
+        "Bisel (tipo)"
+      ]
+    ],
+    "categoria": "Eléctrico",
+    "categoriaRevit": "Aparatos eléctricos",
+    "parametrica": true,
+    "materiales": [],
+    "descripcion": "Placa negra de tres teclas con puntos LED, 80 × 120 mm. Familia propia basada en plano de trabajo; en el hotel va en la cabecera (junto a cada cama), en el hall de entrada y en el baño, en las mismas posiciones del modelo de redes.",
+    "uso": "Basada en plano de trabajo: colocar sobre la cara visible del muro (pintura, panel de cabecera o enchape) eligiendo \"Colocar en cara\".",
+    "revit": "2026",
+    "peso": 581632,
+    "galeria": []
+  },
+  {
+    "id": "toma-doble-horizontal",
+    "nombre": "Toma doble negra horizontal",
+    "codigo": "Duplex_Outlet_Black_Horizontal",
+    "archivo": "familias/electrico/Duplex_Outlet_Black_Horizontal.rfa",
+    "imagen": "imagenes/producto/toma-doble-horizontal.png",
+    "resumen": "Toma doble en placa negra, 120 × 80 mm.",
+    "medidas": [
+      [
+        "Placa",
+        "120 × 80 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Ancho / Alto",
+        "Tamaño de la placa (tipo)"
+      ],
+      [
+        "Profundidad",
+        "Tipo"
+      ],
+      [
+        "Margen marco",
+        "Tipo"
+      ],
+      [
+        "Junta modulo",
+        "Tipo"
+      ],
+      [
+        "Bisel",
+        "Tipo"
+      ]
+    ],
+    "categoria": "Eléctrico",
+    "categoriaRevit": "Aparatos eléctricos",
+    "parametrica": true,
+    "materiales": [],
+    "descripcion": "Toma doble en placa negra, 120 × 80 mm. Familia propia basada en plano de trabajo; en el hotel va en la cabecera (junto a cada cama), en el hall de entrada y en el baño, en las mismas posiciones del modelo de redes.",
+    "uso": "Basada en plano de trabajo: colocar sobre la cara visible del muro (pintura, panel de cabecera o enchape) eligiendo \"Colocar en cara\".",
+    "revit": "2026",
+    "peso": 495616,
+    "galeria": []
+  },
+  {
+    "id": "toma-doble-vertical",
+    "nombre": "Toma doble negra vertical",
+    "codigo": "Duplex_Outlet_Black_Vertical",
+    "archivo": "familias/electrico/Duplex_Outlet_Black_Vertical.rfa",
+    "imagen": "imagenes/producto/toma-doble-vertical.png",
+    "resumen": "Toma doble en placa negra, 80 × 120 mm.",
+    "medidas": [
+      [
+        "Placa",
+        "80 × 120 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Ancho / Alto",
+        "Tamaño de la placa (tipo)"
+      ],
+      [
+        "Profundidad",
+        "Tipo"
+      ],
+      [
+        "Margen marco",
+        "Tipo"
+      ],
+      [
+        "Junta modulo",
+        "Tipo"
+      ],
+      [
+        "Bisel",
+        "Tipo"
+      ]
+    ],
+    "categoria": "Eléctrico",
+    "categoriaRevit": "Aparatos eléctricos",
+    "parametrica": true,
+    "materiales": [],
+    "descripcion": "Toma doble en placa negra, 80 × 120 mm. Familia propia basada en plano de trabajo; en el hotel va en la cabecera (junto a cada cama), en el hall de entrada y en el baño, en las mismas posiciones del modelo de redes.",
+    "uso": "Basada en plano de trabajo: colocar sobre la cara visible del muro (pintura, panel de cabecera o enchape) eligiendo \"Colocar en cara\".",
+    "revit": "2026",
+    "peso": 495616,
+    "galeria": []
+  },
+  {
+    "id": "minibar-acolchado",
+    "nombre": "Minibar acolchado con cubierta de mármol",
+    "codigo": "HLF-MOB ME-02 Minibar Acolchado Curvo",
+    "archivo": "familias/HLF-MOB ME-02 Minibar Acolchado Curvo.rfa",
+    "categoria": "Mobiliario",
+    "categoriaRevit": "Mobiliario",
+    "parametrica": false,
+    "imagen": "imagenes/producto/minibar-acolchado.png",
+    "resumen": "Mueble bar acolchado oscuro con tiradores de latón, cubierta de mármol, cafetera negra y tazas de porcelana.",
+    "descripcion": "Como el render del bar: cuerpo en cuero acolchado oscuro, tirador redondo de latón y cubierta de mármol. La geometría importada se convirtió en piezas propias para que cada objeto tenga su material (antes todo salía en madera).",
+    "medidas": [
+      [
+        "Mueble",
+        "625 × 800 × 1285 mm"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-MINIBAR CUERO ACOLCHADO",
+      "HLF-MINIBAR CUERO LATERAL",
+      "HLF-MINIBAR CUBIERTA MARMOL",
+      "HLF-MINIBAR PORCELANA BLANCA",
+      "Gold Blurry"
+    ],
+    "uso": "Basada en nivel. Va en el nicho del bar, entre el closet y el muro del hall, con espejo de piso a dintel detrás.",
+    "revit": "2026",
+    "peso": 970752,
+    "galeria": []
   }
 ]
