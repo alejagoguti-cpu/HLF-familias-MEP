@@ -10,12 +10,17 @@ Familias creadas para el gemelo digital del **Hotel La Fontana – Piso 2** (`HL
 |---|---|---|---|
 | `familias/HLF-ROCIADOR COLGANTE ESCUDO.rfa` | Rociadores | Rociador colgante con escudo redondo blanco y tapa protectora roja-naranja con ranura (como en obra) | Escudo Ø78 mm · cuelga 58 mm · hueco en cielo Ø50 mm · niple cromado Ø27 hacia la red |
 | `familias/HLF-BALA LED EMPOTRADA.rfa` | Luminarias | Bala LED empotrada: aro blanco, reflector gris escalonado hundido y lámpara al fondo | Aro Ø100 mm (2 mm bajo el cielo) · abertura Ø62 · profundidad 75 mm · hueco en cielo Ø64 mm |
+| `familias/HLF-MOB ESP-03 Espejo Piso Cornisa.rfa` | Modelos genéricos | Espejo rectangular de piso a cornisa con marco negro delgado (como el render de la habitación twin), **paramétrico** | Parámetros de ejemplar: **Ancho**, **Alto**, **Altura base**, **Ancho marco**, **Fondo marco**, **Espesor espejo**; de tipo: Material marco / Material espejo. Geometría amarrada a planos de referencia (14 alineaciones, 10 cotas) |
 | `familias/HLF-REJILLA LINEAL PARAMETRICA.rfa` | Terminales de aire | Rejilla lineal de lamas horizontales, **paramétrica** | Parámetros de ejemplar **Largo** y **Alto** (medida total del marco); las lamas se reparten solas |
 
 ### Cómo usarlas
 - **Rociador y bala**: no son alojadas. El origen es la **cara inferior del cielo raso**: coloca en el nivel y pon *Elevación desde el nivel* = altura del cielo (ej. 2.10 m en hall/baño, 2.40 m en habitación). Luego **Modificar › Cortar geometría** (o `InstanceVoidCutUtils.AddInstanceVoidCut`) sobre el cielo para abrir el hueco. Las familias tienen activado *Cortar con vacíos al cargar*.
 - **Rejilla lineal**: la familia es de cielo; para ponerla en un muro/faldón se gira −90° sobre su eje X (cara hacia el recinto). El vano en el drywall se hace con una abertura de muro del tamaño del cuello (`Largo − 57 mm` × `Alto − 57 mm`). Si cambias Largo/Alto, actualiza el vano.
 - La rejilla se derivó de la familia de fabricante *L-BG (BIMobject)*: se reemplazaron las fórmulas `Listed Size A/B` por `Largo − 0.135'` / `Alto − 0.135'`. Puede mostrar avisos de "restricciones entre geometría" que vienen de la familia original y no afectan.
+
+- **Espejo ESP-03**: no alojado; origen = centro inferior de la cara del muro, espejo hacia el frente (vista Front). Colocar en el nivel y girar para que mire al recinto. En 215: 1281 × 1955 mm, de piso a cornisa, junto a la ventana en el muro de la cabecera.
+
+![Espejo piso-cornisa](imagenes/hab215_espejo_piso_cornisa.png)
 
 ### Materiales (con apariencia para vista Realista)
 `HLF-ROCIADOR ESCUDO BLANCO`, `HLF-ROCIADOR TAPA ROJA`, `HLF-ROCIADOR CUERPO CROMO`, `HLF-ROCIADOR COPA GRIS`, `HLF-ROCIADOR RANURA OSCURA`, `HLF-BALA ARO BLANCO`, `HLF-BALA REFLECTOR GRIS`, `HLF-BALA REFLECTOR OSCURO`, `HLF-BALA LAMPARA`.
