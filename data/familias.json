@@ -199,5 +199,584 @@
       "Mirror"
     ],
     "uso": "No alojada. Origen = centro inferior de la cara del muro; el espejo mira al frente. Colocar en el nivel y girar para que mire al recinto."
+  },
+  {
+    "id": "nicho-ducha-led-marmol",
+    "nombre": "Nicho de ducha LED en mármol",
+    "codigo": "HLF-NICHO DUCHA LED MARMOL",
+    "archivo": "familias/HLF-NICHO DUCHA LED MARMOL.rfa",
+    "categoria": "Baño · accesorios",
+    "categoriaRevit": "Modelos genéricos",
+    "parametrica": true,
+    "imagen": "imagenes/producto/nicho.png",
+    "resumen": "Nicho empotrado en el muro de la ducha, forrado en mármol gris con ranura de luz LED.",
+    "descripcion": "Va en un muro de enchape de 140 mm junto al piso de la ducha, con el centro a 1.35 m. Trae vacío propio que corta el muro y 28 restricciones bloqueadas.",
+    "medidas": [
+      [
+        "Habitaciones estándar",
+        "1450 × 300 × 120 mm"
+      ],
+      [
+        "Suite 214",
+        "770 × 300 mm"
+      ],
+      [
+        "Centro",
+        "1.35 m sobre el piso"
+      ]
+    ],
+    "parametros": [
+      [
+        "Ancho",
+        "Ejemplar"
+      ],
+      [
+        "Alto",
+        "Ejemplar"
+      ],
+      [
+        "Profundidad",
+        "Ejemplar"
+      ],
+      [
+        "Espesor mármol",
+        "Ejemplar"
+      ],
+      [
+        "Marco",
+        "Ejemplar"
+      ],
+      [
+        "Ranura LED",
+        "Ejemplar"
+      ],
+      [
+        "Material mármol",
+        "Tipo"
+      ]
+    ],
+    "materiales": [
+      "HLF-MESON MARMOL GRIS"
+    ],
+    "uso": "No alojada. Colocar contra el muro y aplicar Cortar geometría sobre el muro para abrir el vano.",
+    "revit": "2026",
+    "peso": 548864,
+    "galeria": []
+  },
+  {
+    "id": "registro-valvulas",
+    "nombre": "Registro de válvulas 130 × 130",
+    "codigo": "HLF-REGISTRO VALVULAS 130x130",
+    "archivo": "familias/HLF-REGISTRO VALVULAS 130x130.rfa",
+    "categoria": "Baño · accesorios",
+    "categoriaRevit": "Modelos genéricos",
+    "parametrica": false,
+    "imagen": "imagenes/producto/registro.png",
+    "resumen": "Tapa de registro para las válvulas de corte del baño, empotrada en el enchape.",
+    "descripcion": "Registro de 130 × 130 mm frente a las válvulas de agua fría y caliente de cada baño. Corta el muro con un vacío sin adjuntar.",
+    "medidas": [
+      [
+        "Tapa",
+        "130 × 130 mm"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [],
+    "uso": "No alojada. Colocar sobre la cara del enchape frente a las válvulas y Cortar geometría sobre el muro.",
+    "revit": "2026",
+    "peso": 536576,
+    "galeria": []
+  },
+  {
+    "id": "espejo-bano-retroiluminado",
+    "nombre": "Espejo de baño con marco retroiluminado",
+    "codigo": "HLF-MOB ESP-01 Espejo Marco Retroiluminado",
+    "archivo": "familias/HLF-MOB ESP-01 Espejo Marco Retroiluminado.rfa",
+    "categoria": "Baño · accesorios",
+    "categoriaRevit": "Modelos genéricos",
+    "parametrica": true,
+    "imagen": "imagenes/producto/esp01.png",
+    "resumen": "Espejo sobre el mesón con marco bronce y luz LED cálida perimetral.",
+    "descripcion": "Reconstruido paramétrico con 24 restricciones. Se ubica centrado sobre el mesón de mármol de cada baño.",
+    "medidas": [
+      [
+        "Baño estándar",
+        "1200 × 800 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Ancho espejo",
+        "Ejemplar"
+      ],
+      [
+        "Alto espejo",
+        "Ejemplar"
+      ],
+      [
+        "Altura base",
+        "Ejemplar"
+      ],
+      [
+        "Ancho marco",
+        "Ejemplar"
+      ],
+      [
+        "Fondo marco",
+        "Ejemplar"
+      ],
+      [
+        "Retiro espejo",
+        "Ejemplar"
+      ],
+      [
+        "Retiro LED",
+        "Ejemplar"
+      ],
+      [
+        "Espesor LED",
+        "Ejemplar"
+      ]
+    ],
+    "materiales": [
+      "HLF-MOB BRONCE LATON",
+      "HLF-VIDRIO LUZ CALIDA",
+      "Mirror"
+    ],
+    "uso": "No alojada. Colocar contra el muro sobre el mesón y girar para que mire al baño.",
+    "revit": "2026",
+    "peso": 544768,
+    "galeria": []
+  },
+  {
+    "id": "espejo-cuerpo-entero",
+    "nombre": "Espejo de cuerpo entero",
+    "codigo": "HLF-MOB ESP-02 Espejo Cuerpo Entero",
+    "archivo": "familias/HLF-MOB ESP-02 Espejo Cuerpo Entero.rfa",
+    "categoria": "Baño · accesorios",
+    "categoriaRevit": "Modelos genéricos",
+    "parametrica": true,
+    "imagen": "imagenes/producto/esp02.png",
+    "resumen": "Espejo vertical de esquinas redondeadas y marco negro, junto a la puerta del baño.",
+    "descripcion": "Tipo Estándar con vidrio Mirror y marco de acero negro.",
+    "medidas": [
+      [
+        "Ejemplo 215",
+        "540 × 1650 mm"
+      ],
+      [
+        "Altura base",
+        "0.35 m"
+      ]
+    ],
+    "parametros": [
+      [
+        "Ancho",
+        "Ejemplar"
+      ],
+      [
+        "Alto",
+        "Ejemplar"
+      ],
+      [
+        "Altura base",
+        "Ejemplar"
+      ],
+      [
+        "Ancho marco",
+        "Ejemplar"
+      ],
+      [
+        "Fondo marco",
+        "Ejemplar"
+      ],
+      [
+        "Espesor espejo",
+        "Ejemplar"
+      ]
+    ],
+    "materiales": [
+      "HLF-ACERO NEGRO",
+      "Mirror"
+    ],
+    "uso": "No alojada. Colocar contra el muro junto a la puerta del baño, del lado de la habitación.",
+    "revit": "2026",
+    "peso": 544768,
+    "galeria": []
+  },
+  {
+    "id": "meson-marmol-gris",
+    "nombre": "Mesón de baño en mármol gris",
+    "codigo": "HLF-MOB BAÑO MESON MARMOL GRIS",
+    "archivo": "familias/HLF-MOB BAÑO MESON MARMOL GRIS.rfa",
+    "categoria": "Baño · accesorios",
+    "categoriaRevit": "Muebles de obra",
+    "parametrica": false,
+    "imagen": "imagenes/producto/meson.png",
+    "resumen": "Mesón de mármol gris con entrepaño y estructura en tubo metálico de 40 × 40.",
+    "descripcion": "Tomado del baño de la 215 según la foto de obra: tablero con hueco para el lavamanos, entrepaño inferior y estructura oculta de tubo negro anclada al muro.",
+    "medidas": [
+      [
+        "Ejemplo 215",
+        "970 × 561 mm"
+      ],
+      [
+        "Altura",
+        "0.32 – 0.86 m"
+      ],
+      [
+        "Estructura",
+        "Tubo 40 × 40 mm"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-MESON MARMOL GRIS",
+      "HLF-ACERO NEGRO"
+    ],
+    "uso": "No alojada. Origen = centro de la cara posterior (contra el muro) al nivel del piso.",
+    "revit": "2026",
+    "peso": 450560,
+    "galeria": []
+  },
+  {
+    "id": "division-vidrio-ducha",
+    "nombre": "División de vidrio templado para ducha",
+    "codigo": "HLF-MOB BAÑO DIVISION VIDRIO DUCHA",
+    "archivo": "familias/HLF-MOB BAÑO DIVISION VIDRIO DUCHA.rfa",
+    "categoria": "Baño · accesorios",
+    "categoriaRevit": "Modelos genéricos",
+    "parametrica": false,
+    "imagen": "imagenes/producto/division.png",
+    "resumen": "Vidrio templado de 10 mm: fijo + puerta + fijo, con bisagras, pinzas y manija negras.",
+    "descripcion": "División de piso a cielo del baño, en la línea donde cambia el piso de la ducha. Incluye los herrajes: bisagras vidrio-vidrio, pinzas a muro y manija.",
+    "medidas": [
+      [
+        "Ejemplo 215",
+        "2052 × 2085 mm"
+      ],
+      [
+        "Vidrio",
+        "10 mm templado"
+      ],
+      [
+        "Módulos",
+        "fijo 620 + puerta 700 + fijo"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "Glass",
+      "HLF-ACERO NEGRO"
+    ],
+    "uso": "No alojada. Origen = inicio de la división, centro del vidrio, nivel de piso.",
+    "revit": "2026",
+    "peso": 450560,
+    "galeria": []
+  },
+  {
+    "id": "kohler-griferia-lavamanos",
+    "nombre": "Grifería de lavamanos Kohler Taut",
+    "codigo": "KOHLER_Taut_K-37885-4-CP",
+    "archivo": "familias/bano/KOHLER_Taut_K-37885-4-CP.rfa",
+    "categoria": "Grifería y aparatos",
+    "categoriaRevit": "Aparatos sanitarios",
+    "parametrica": true,
+    "imagen": "imagenes/producto/kohler-griferia-lavamanos.png",
+    "resumen": "Monocontrol de mesón con mangueras y desagüe que se ajustan al espesor del mesón.",
+    "descripcion": "Monocontrol de mesón con mangueras y desagüe que se ajustan al espesor del mesón. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Espesor del mesón",
+        "Ejemplar"
+      ],
+      [
+        "Distancia desagüe",
+        "Ejemplar"
+      ],
+      [
+        "Profundidad desagüe",
+        "Ejemplar"
+      ],
+      [
+        "Alcance del caño",
+        "Tipo"
+      ],
+      [
+        "Altura total",
+        "Tipo"
+      ],
+      [
+        "Longitud mangueras",
+        "Tipo"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 696320,
+    "galeria": []
+  },
+  {
+    "id": "kohler-mezclador-ducha",
+    "nombre": "Mezclador de ducha Kohler Pitch",
+    "codigo": "Shower-Shower_Trim-KOHLER-Pitch-K-TLS97077",
+    "archivo": "familias/bano/Shower-Shower_Trim-KOHLER-Pitch-K-TLS97077.rfa",
+    "categoria": "Grifería y aparatos",
+    "categoriaRevit": "Aparatos sanitarios",
+    "parametrica": true,
+    "imagen": "imagenes/producto/kohler-mezclador-ducha.png",
+    "resumen": "Placa y manija del mezclador de la ducha, en cromo o latón cepillado.",
+    "descripcion": "Placa y manija del mezclador de la ducha, en cromo o latón cepillado. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Distance To Showerarm",
+        "Ejemplar"
+      ],
+      [
+        "Panel Thickness",
+        "Tipo"
+      ],
+      [
+        "Handle Clearance",
+        "Tipo"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 917504,
+    "galeria": []
+  },
+  {
+    "id": "kohler-ducha-lluvia",
+    "nombre": "Ducha tipo lluvia Kohler Awaken",
+    "codigo": "Shower-Rainhead-KOHLER-Awaken-K-76464_LIBRE",
+    "archivo": "familias/bano/Shower-Rainhead-KOHLER-Awaken-K-76464_LIBRE.rfa",
+    "categoria": "Grifería y aparatos",
+    "categoriaRevit": "Aparatos sanitarios",
+    "parametrica": true,
+    "imagen": "imagenes/producto/kohler-ducha-lluvia.png",
+    "resumen": "Regadera tipo lluvia instalada bajo el cielo de la ducha.",
+    "descripcion": "Regadera tipo lluvia instalada bajo el cielo de la ducha. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 569344,
+    "galeria": []
+  },
+  {
+    "id": "kohler-codo-pared",
+    "nombre": "Codo de salida a muro Kohler Beitou",
+    "codigo": "Shower-Wall_Supply_Elbow-KOHLER-BEITOU-K-26310",
+    "archivo": "familias/bano/Shower-Wall_Supply_Elbow-KOHLER-BEITOU-K-26310.rfa",
+    "categoria": "Grifería y aparatos",
+    "categoriaRevit": "Aparatos sanitarios",
+    "parametrica": true,
+    "imagen": "imagenes/producto/kohler-codo-pared.png",
+    "resumen": "Codo de suministro a muro para la ducha de mano.",
+    "descripcion": "Codo de suministro a muro para la ducha de mano. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Panel Thickness",
+        "Tipo"
+      ],
+      [
+        "Width",
+        "Tipo"
+      ],
+      [
+        "Height",
+        "Tipo"
+      ],
+      [
+        "Length",
+        "Tipo"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 770048,
+    "galeria": []
+  },
+  {
+    "id": "kohler-desague",
+    "nombre": "Desagüe clicker Kohler",
+    "codigo": "KOHLER_Desague_Clicker_K-37885-4",
+    "archivo": "familias/bano/KOHLER_Desague_Clicker_K-37885-4.rfa",
+    "categoria": "Grifería y aparatos",
+    "categoriaRevit": "Accesorios de tuberías",
+    "parametrica": true,
+    "imagen": "imagenes/producto/kohler-desague.png",
+    "resumen": "Desagüe push (clicker) de 1-1/4\" para el lavamanos.",
+    "descripcion": "Desagüe push (clicker) de 1-1/4\" para el lavamanos. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Diámetro desagüe",
+        "Tipo"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 544768,
+    "galeria": []
+  },
+  {
+    "id": "genebre-sifon",
+    "nombre": "Sifón de botella extensible Genebre",
+    "codigo": "GENEBRE_1610_07_Sifon_Botella_Extensible",
+    "archivo": "familias/bano/GENEBRE_1610_07_Sifon_Botella_Extensible.rfa",
+    "categoria": "Grifería y aparatos",
+    "categoriaRevit": "Accesorios de tuberías",
+    "parametrica": true,
+    "imagen": "imagenes/producto/genebre-sifon.png",
+    "resumen": "Sifón cromado de 1-1/4\" con extensiones vertical y horizontal ajustables.",
+    "descripcion": "Sifón cromado de 1-1/4\" con extensiones vertical y horizontal ajustables. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Altura_Instalacion",
+        "Ejemplar"
+      ],
+      [
+        "Altura_Extension_Vertical",
+        "Ejemplar"
+      ],
+      [
+        "Longitud_Extension_Horizontal",
+        "Ejemplar"
+      ],
+      [
+        "Distancia_Eje_Muro",
+        "Ejemplar (fórmula)"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 561152,
+    "galeria": []
+  },
+  {
+    "id": "grival-regulacion",
+    "nombre": "Llave de regulación Grival Moderna",
+    "codigo": "GRIVAL_Regulacion_Moderna_HM_1-2_719690001",
+    "archivo": "familias/bano/GRIVAL_Regulacion_Moderna_HM_1-2_719690001.rfa",
+    "categoria": "Grifería y aparatos",
+    "categoriaRevit": "Accesorios de tuberías",
+    "parametrica": true,
+    "imagen": "imagenes/producto/grival-regulacion.png",
+    "resumen": "Llave de paso de 1/2\" cromada con escudo, para lavamanos y sanitario.",
+    "descripcion": "Llave de paso de 1/2\" cromada con escudo, para lavamanos y sanitario. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Altura de instalación",
+        "Ejemplar"
+      ],
+      [
+        "Diámetro nominal",
+        "Tipo"
+      ],
+      [
+        "Espesor escudo",
+        "Tipo"
+      ],
+      [
+        "Largo cubo",
+        "Tipo"
+      ],
+      [
+        "Longitud total",
+        "Tipo"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 761856,
+    "galeria": []
+  },
+  {
+    "id": "valvula-compuerta",
+    "nombre": "Válvula de compuerta 3/4\"",
+    "codigo": "707630001-Valvula-Compuerta-1-2P",
+    "archivo": "familias/bano/707630001-Valvula-Compuerta-1-2P.rfa",
+    "categoria": "Grifería y aparatos",
+    "categoriaRevit": "Accesorios de tuberías",
+    "parametrica": true,
+    "imagen": "imagenes/producto/valvula-compuerta.png",
+    "resumen": "Válvula de corte de agua fría y caliente detrás del registro.",
+    "descripcion": "Válvula de corte de agua fría y caliente detrás del registro. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Diámetro",
+        "Tipo"
+      ],
+      [
+        "Diametro 2",
+        "Tipo"
+      ],
+      [
+        "Longitud",
+        "Tipo"
+      ],
+      [
+        "Alto",
+        "Tipo"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 1572864,
+    "galeria": []
+  },
+  {
+    "id": "biar-lavamanos",
+    "nombre": "Lavamanos Biar 53 × 39",
+    "codigo": "118350004_BIM_Revit_LIBRE",
+    "archivo": "familias/bano/118350004_BIM_Revit_LIBRE.rfa",
+    "categoria": "Grifería y aparatos",
+    "categoriaRevit": "Aparatos sanitarios",
+    "parametrica": true,
+    "imagen": "imagenes/producto/biar-lavamanos.png",
+    "resumen": "Lavamanos de sobreponer sobre el mesón de mármol.",
+    "descripcion": "Lavamanos de sobreponer sobre el mesón de mármol. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 917504,
+    "galeria": []
+  },
+  {
+    "id": "duravit-lavamanos",
+    "nombre": "Lavamanos Duravit DuraSquare",
+    "codigo": "DURAVIT_073245-DuraSquare-Hand-Rinse-Bathroom-Si",
+    "archivo": "familias/bano/DURAVIT_073245-DuraSquare-Hand-Rinse-Bathroom-Si.rfa",
+    "categoria": "Grifería y aparatos",
+    "categoriaRevit": "Aparatos sanitarios",
+    "parametrica": true,
+    "imagen": "imagenes/producto/duravit-lavamanos.png",
+    "resumen": "Lavamanos de manos rectangular de las suites junior.",
+    "descripcion": "Lavamanos de manos rectangular de las suites junior. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 2539520,
+    "galeria": []
   }
 ]

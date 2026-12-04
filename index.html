@@ -136,7 +136,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </a>
     <label class="search" aria-label="Buscar familias">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Buscar rociador, bala, rejilla, espejo…">
+      <input id="q" type="search" placeholder="Buscar rociador, nicho, grifería, Kohler, Grival…">
     </label>
   </div>
 </header>
@@ -145,7 +145,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div id="catalog">
     <div class="hero">
       <h1>Familias Revit hechas para el hotel, listas para descargar</h1>
-      <p>Objetos modelados a partir de las fotos de obra y los renders de diseño. Se instalan al ras del cielo raso, lo perforan como en la construcción real y las paramétricas cambian de medida desde Propiedades.</p>
+      <p>Cielo raso, baño, grifería y mobiliario modelados a partir de las fotos de obra y los renders de diseño. Se instalan como en la construcción real (perforan el cielo o el muro) y las paramétricas cambian de medida desde Propiedades.</p>
       <div class="stats" id="stats"></div>
     </div>
     <div class="layout">
@@ -232,7 +232,7 @@ function route(){
       <p class="lead">${esc(f.descripcion)}</p>
       <div class="actions"><button class="dl" onclick="download('${f.id}')">${ICON_DL}Descargar .rfa</button>
         <span class="file"><b>${esc(fileName(f.archivo))}</b>Revit ${f.revit} · ${kb(f.peso)}</span></div>
-      <section class="block"><h3>Medidas</h3><table>${rows(f.medidas)}</table></section>
+      ${f.medidas.length?`<section class="block"><h3>Medidas</h3><table>${rows(f.medidas)}</table></section>`:""}
       ${f.parametros.length?`<section class="block"><h3>Parámetros editables</h3><table>${rows(f.parametros)}</table></section>`:''}
       ${f.materiales.length?`<section class="block"><h3>Materiales</h3><div class="tags">${f.materiales.map(m=>`<span>${esc(m)}</span>`).join('')}</div></section>`:''}
       <section class="block"><h3>Cómo colocarla</h3><div class="note">${esc(f.uso)}</div></section>
