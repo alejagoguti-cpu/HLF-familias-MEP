@@ -406,37 +406,78 @@
   },
   {
     "id": "meson-marmol-gris",
-    "nombre": "Mesón de baño en mármol gris",
-    "codigo": "HLF-MOB BAÑO MESON MARMOL GRIS",
-    "archivo": "familias/HLF-MOB BAÑO MESON MARMOL GRIS.rfa",
+    "nombre": "Mesón de baño en mármol gris (paramétrico)",
+    "codigo": "HLF-MOB BAÑO MESON MARMOL PARAMETRICO",
+    "archivo": "familias/HLF-MOB BAÑO MESON MARMOL PARAMETRICO.rfa",
     "categoria": "Baño · accesorios",
     "categoriaRevit": "Muebles de obra",
-    "parametrica": false,
+    "parametrica": true,
     "imagen": "imagenes/producto/meson.png",
-    "resumen": "Mesón de mármol gris con entrepaño y estructura en tubo metálico de 40 × 40.",
-    "descripcion": "Tomado del baño de la 215 según la foto de obra: tablero con hueco para el lavamanos, entrepaño inferior y estructura oculta de tubo negro anclada al muro.",
+    "resumen": "Mesón de mármol en caja (tablero, faldón, laterales y fondo) con hueco para lavamanos y entrepaño inferior; todas las medidas editables.",
+    "descripcion": "Reconstruido paramétrico a partir del mesón de la 215: 40 caras amarradas a planos de referencia y 18 cotas con parámetro. Origen al centro de la cara posterior (muro), a nivel de piso.",
     "medidas": [
       [
         "Ejemplo 215",
-        "970 × 561 mm"
+        "970 × 560 mm, tablero a 0.86 m"
       ],
       [
-        "Altura",
-        "0.32 – 0.86 m"
+        "Cajón",
+        "200 mm (tablero 30 + faldón y laterales 20 + fondo 20)"
       ],
       [
-        "Estructura",
-        "Tubo 40 × 40 mm"
+        "Entrepaño",
+        "40 mm a 0.36 m, retrocedido 40 mm"
       ]
     ],
-    "parametros": [],
+    "parametros": [
+      [
+        "Ancho",
+        "Ejemplar"
+      ],
+      [
+        "Fondo",
+        "Ejemplar"
+      ],
+      [
+        "Altura meson",
+        "Ejemplar"
+      ],
+      [
+        "Espesor tablero",
+        "Ejemplar"
+      ],
+      [
+        "Alto cajon",
+        "Ejemplar"
+      ],
+      [
+        "Espesor faldon / lateral / fondo cajon",
+        "Ejemplar"
+      ],
+      [
+        "Altura entrepano / Espesor entrepano / Retroceso entrepano",
+        "Ejemplar"
+      ],
+      [
+        "Ancho / Fondo / Retiro hueco lavamanos",
+        "Ejemplar"
+      ],
+      [
+        "Desfase lavamanos",
+        "Ejemplar (desde el centro)"
+      ],
+      [
+        "Material marmol",
+        "Tipo"
+      ]
+    ],
     "materiales": [
       "HLF-MESON MARMOL GRIS",
       "HLF-ACERO NEGRO"
     ],
-    "uso": "No alojada. Origen = centro de la cara posterior (contra el muro) al nivel del piso.",
+    "uso": "Basada en nivel. Colocar con el origen en la cara del muro, centro del mesón, y ajustar Desfase lavamanos al eje del lavamanos.",
     "revit": "2026",
-    "peso": 450560,
+    "peso": 475136,
     "galeria": []
   },
   {
