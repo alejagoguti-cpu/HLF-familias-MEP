@@ -1151,5 +1151,42 @@
     "revit": "2026",
     "peso": 458752,
     "galeria": []
+  },
+  {
+    "id": "espejo-aumento-led",
+    "nombre": "Espejo de aumento LED con brazo",
+    "codigo": "HLF-ESPEJO AUMENTO LED BRAZO",
+    "archivo": "familias/HLF-ESPEJO AUMENTO LED BRAZO.rfa",
+    "categoria": "Baño · accesorios",
+    "categoriaRevit": "Modelos genéricos",
+    "parametrica": false,
+    "imagen": "imagenes/producto/espejo-aumento-led.png",
+    "resumen": "Espejo redondo de aumento con aro LED, carcasa blanca y brazo cromado a muro.",
+    "descripcion": "Según la foto de obra: va en el muro lateral del baño, junto al espejo grande y encima del interruptor. Roseta cromada Ø70, brazo con rótula, cabezal Ø236 con aro LED frío y vidrio de aumento.",
+    "medidas": [
+      [
+        "Cabezal",
+        "Ø 236 mm"
+      ],
+      [
+        "Sale del muro",
+        "233 mm"
+      ],
+      [
+        "Altura en 215",
+        "1.45 m al centro"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-CROMO BRILLANTE",
+      "HLF-ESPEJO AUMENTO CARCASA BLANCA",
+      "HLF-LED AZUL FRIO",
+      "Mirror"
+    ],
+    "uso": "Basada en plano de trabajo: colocar en la cara del muro con dirección de referencia horizontal; el cabezal mira al recinto.",
+    "revit": "2026",
+    "peso": 462848,
+    "galeria": []
   }
 ]
