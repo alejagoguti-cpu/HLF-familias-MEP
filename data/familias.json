@@ -1081,5 +1081,75 @@
     "revit": "2026",
     "peso": 458752,
     "galeria": []
+  },
+  {
+    "id": "aplique-cabecero-laton",
+    "nombre": "Aplique de cabecero en latón",
+    "codigo": "HLF-APLIQUE CABECERO LATON",
+    "archivo": "familias/HLF-APLIQUE CABECERO LATON.rfa",
+    "categoria": "Iluminación",
+    "categoriaRevit": "Luminarias",
+    "parametrica": false,
+    "imagen": "imagenes/hab215_cabecero_mesa_noche.png",
+    "resumen": "Aplique de muro: disco de latón, brazo y pantalla cónica ancha de latón cepillado.",
+    "descripcion": "Según la foto de obra (reemplaza la lámpara colgante): disco Ø104 a muro, brazo de 160 mm y varilla que baja a una pantalla cónica Ø280 con difusor blanco. Va centrado sobre el par interruptor + toma de cada mesa de noche.",
+    "medidas": [
+      [
+        "Disco",
+        "Ø 104 mm"
+      ],
+      [
+        "Pantalla",
+        "Ø 280 mm"
+      ],
+      [
+        "Sobresale",
+        "≈ 300 mm"
+      ],
+      [
+        "Altura en 215",
+        "0.99 m al centro del disco"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-LATON CEPILLADO",
+      "HLF-LENTE LED BLANCO"
+    ],
+    "uso": "Basada en plano de trabajo: colocar en la cara del panel del cabecero con dirección de referencia horizontal.",
+    "revit": "2026",
+    "peso": 458752,
+    "galeria": []
+  },
+  {
+    "id": "mesa-noche-cilindrica",
+    "nombre": "Mesa de noche cilíndrica en cuero",
+    "codigo": "HLF-MOB MES-01 Mesa Noche Cilindrica Suite",
+    "archivo": "familias/HLF-MOB MES-01 Mesa Noche Cilindrica Suite.rfa",
+    "categoria": "Mobiliario",
+    "categoriaRevit": "Mobiliario",
+    "parametrica": false,
+    "imagen": "imagenes/hab215_cabecero_mesa_noche.png",
+    "resumen": "Cilindro de cuero taupe con tapa redonda oscura empotrada, sin lámpara colgante.",
+    "descripcion": "Modelada de nuevo según la foto de obra: cuerpo de revolución Ø450 × 600 mm con borde inferior redondeado y tapa oscura empotrada.",
+    "medidas": [
+      [
+        "Diámetro",
+        "450 mm"
+      ],
+      [
+        "Alto",
+        "600 mm"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-MESA NOCHE CUERO TAUPE",
+      "HLF-MESA NOCHE TAPA OSCURA"
+    ],
+    "uso": "Basada en nivel; origen al centro de la base.",
+    "revit": "2026",
+    "peso": 458752,
+    "galeria": []
   }
 ]
