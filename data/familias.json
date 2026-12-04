@@ -781,11 +781,11 @@
   },
   {
     "id": "interruptor-triple-horizontal",
-    "nombre": "Interruptor triple negro horizontal",
+    "nombre": "Interruptor triple gris grafito horizontal",
     "codigo": "Triple_Switch_Black_Horizontal",
     "archivo": "familias/electrico/Triple_Switch_Black_Horizontal.rfa",
     "imagen": "imagenes/producto/interruptor-triple-horizontal.png",
-    "resumen": "Placa negra de tres teclas con puntos LED, 120 × 80 mm.",
+    "resumen": "Placa gris grafito de tres teclas con puntos LED, 120 × 80 mm.",
     "medidas": [
       [
         "Placa",
@@ -830,11 +830,11 @@
   },
   {
     "id": "interruptor-triple-vertical",
-    "nombre": "Interruptor triple negro vertical",
+    "nombre": "Interruptor triple gris grafito vertical",
     "codigo": "Triple_Switch_Black_Vertical",
     "archivo": "familias/electrico/Triple_Switch_Black_Vertical.rfa",
     "imagen": "imagenes/producto/interruptor-triple-vertical.png",
-    "resumen": "Placa negra de tres teclas con puntos LED, 80 × 120 mm.",
+    "resumen": "Placa gris grafito de tres teclas con puntos LED, 80 × 120 mm.",
     "medidas": [
       [
         "Placa",
@@ -879,11 +879,11 @@
   },
   {
     "id": "toma-doble-horizontal",
-    "nombre": "Toma doble negra horizontal",
+    "nombre": "Toma doble gris grafito horizontal",
     "codigo": "Duplex_Outlet_Black_Horizontal",
     "archivo": "familias/electrico/Duplex_Outlet_Black_Horizontal.rfa",
     "imagen": "imagenes/producto/toma-doble-horizontal.png",
-    "resumen": "Toma doble en placa negra, 120 × 80 mm.",
+    "resumen": "Toma doble en placa gris grafito, 120 × 80 mm.",
     "medidas": [
       [
         "Placa",
@@ -924,11 +924,11 @@
   },
   {
     "id": "toma-doble-vertical",
-    "nombre": "Toma doble negra vertical",
+    "nombre": "Toma doble gris grafito vertical",
     "codigo": "Duplex_Outlet_Black_Vertical",
     "archivo": "familias/electrico/Duplex_Outlet_Black_Vertical.rfa",
     "imagen": "imagenes/producto/toma-doble-vertical.png",
-    "resumen": "Toma doble en placa negra, 80 × 120 mm.",
+    "resumen": "Toma doble en placa gris grafito, 80 × 120 mm.",
     "medidas": [
       [
         "Placa",
@@ -1041,6 +1041,45 @@
     "uso": "Basada en plano de trabajo (sin «Siempre vertical»): Colocar en cara del muro o panel; el puerto de red queda a la izquierda.",
     "revit": "2026",
     "peso": 475136,
+    "galeria": []
+  },
+  {
+    "id": "lampara-lectura-laton",
+    "nombre": "Lámpara de lectura LED en latón",
+    "codigo": "HLF-LAMPARA LECTURA LED LATON",
+    "archivo": "familias/HLF-LAMPARA LECTURA LED LATON.rfa",
+    "categoria": "Iluminación",
+    "categoriaRevit": "Luminarias",
+    "parametrica": false,
+    "imagen": "imagenes/producto/lampara-lectura-laton.png",
+    "resumen": "Lector LED de cabecero: disco de latón cepillado a muro y brazo cilíndrico hacia abajo.",
+    "descripcion": "Según la foto de obra: va en el panel del cabecero, encima del aplique y del lado de la cama, unos 35 cm sobre el interruptor. Basada en plano de trabajo.",
+    "medidas": [
+      [
+        "Disco a muro",
+        "Ø 64 mm"
+      ],
+      [
+        "Brazo",
+        "Ø 16 × 104 mm"
+      ],
+      [
+        "Sobresale",
+        "30 mm"
+      ],
+      [
+        "Altura en 215",
+        "1.10 m al centro del disco"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-LATON CEPILLADO",
+      "HLF-LENTE LED BLANCO"
+    ],
+    "uso": "Colocar en la cara del panel del cabecero con dirección de referencia horizontal; el brazo queda hacia abajo.",
+    "revit": "2026",
+    "peso": 458752,
     "galeria": []
   }
 ]
