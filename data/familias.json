@@ -996,5 +996,51 @@
     "revit": "2026",
     "peso": 970752,
     "galeria": []
+  },
+  {
+    "id": "toma-datos-tv",
+    "nombre": "Toma de datos TV (coaxial + red) gris",
+    "codigo": "HLF-TOMA DATOS TV GRIS",
+    "archivo": "familias/electrico/HLF-TOMA DATOS TV GRIS.rfa",
+    "categoria": "Eléctrico",
+    "categoriaRevit": "Dispositivos de datos",
+    "parametrica": true,
+    "imagen": "imagenes/producto/toma-datos-tv.png",
+    "resumen": "Placa gris grafito con conector coaxial tipo F y puerto de red, detrás del TV.",
+    "descripcion": "Modelada según la foto de obra: placa gris grafito de 120 × 80 mm con módulo central, puerto de red redondo, conector coaxial F cromado y etiqueta. Va detrás del TV, bajo el soporte, junto a la toma doble.",
+    "medidas": [
+      [
+        "Placa",
+        "120 × 80 × 8 mm"
+      ],
+      [
+        "Conector F",
+        "sobresale 13 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Ancho",
+        "Tipo"
+      ],
+      [
+        "Alto",
+        "Tipo"
+      ],
+      [
+        "Material placa",
+        "Tipo"
+      ]
+    ],
+    "materiales": [
+      "HLF-PLACA GRIS GRAFITO",
+      "HLF-PLACA MODULO GRIS",
+      "HLF-PLACA PUERTO NEGRO",
+      "HLF-PLACA CONECTOR CROMO"
+    ],
+    "uso": "Basada en plano de trabajo (sin «Siempre vertical»): Colocar en cara del muro o panel; el puerto de red queda a la izquierda.",
+    "revit": "2026",
+    "peso": 475136,
+    "galeria": []
   }
 ]
