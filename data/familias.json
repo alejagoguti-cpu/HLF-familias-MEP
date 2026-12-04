@@ -1229,5 +1229,80 @@
     "revit": "2026",
     "peso": 462848,
     "galeria": []
+  },
+  {
+    "id": "termostato-aire",
+    "nombre": "Termostato / control del aire",
+    "codigo": "HLF-TERMOSTATO AIRE PARED",
+    "archivo": "familias/HLF-TERMOSTATO AIRE PARED.rfa",
+    "categoria": "Climatización",
+    "categoriaRevit": "Dispositivos de control mecánico",
+    "parametrica": false,
+    "imagen": "imagenes/producto/termostato-aire.png",
+    "resumen": "Control de pared del aire acondicionado: caja blanca 86 × 120 mm con pantalla y tres botones.",
+    "descripcion": "Según la foto de obra: en el muro de la habitación junto a la entrada del hall, a 1.45 m al centro.",
+    "medidas": [
+      [
+        "Cuerpo",
+        "86 × 120 × 18 mm"
+      ],
+      [
+        "Altura en 215",
+        "1.45 m al centro"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-TERMOSTATO BLANCO",
+      "HLF-PANTALLA NEGRA",
+      "HLF-TERMOSTATO BOTON GRIS"
+    ],
+    "uso": "Basada en plano de trabajo: colocar en la cara del muro con dirección de referencia horizontal.",
+    "revit": "2026",
+    "peso": 458752,
+    "galeria": []
+  },
+  {
+    "id": "toallero-barra-cromo",
+    "nombre": "Toallero de barra cromado",
+    "codigo": "HLF-TOALLERO BARRA CROMO",
+    "archivo": "familias/HLF-TOALLERO BARRA CROMO.rfa",
+    "categoria": "Baño · accesorios",
+    "categoriaRevit": "Modelos genéricos",
+    "parametrica": true,
+    "imagen": "imagenes/producto/toallero-barra-cromo.png",
+    "resumen": "Barra plana cromada sobre dos soportes cuadrados; va en el frente del mesón, delante de cada lavamanos.",
+    "descripcion": "Lógica de obra (habitación 214): un toallero frente a cada lavamanos, centrado con él y a media altura del faldón del mesón.",
+    "medidas": [
+      [
+        "Largo por defecto",
+        "500 mm"
+      ],
+      [
+        "Barra",
+        "20 × 8 mm"
+      ],
+      [
+        "Sobresale",
+        "40 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Largo toallero",
+        "Ejemplar"
+      ],
+      [
+        "Ancho soporte",
+        "Tipo"
+      ]
+    ],
+    "materiales": [
+      "HLF-CROMO BRILLANTE"
+    ],
+    "uso": "Basada en plano de trabajo: colocar en la cara frontal del mesón, centrado con el lavamanos.",
+    "revit": "2026",
+    "peso": 458752,
+    "galeria": []
   }
 ]
