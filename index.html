@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HLF Biblioteca BIM</title>
+<meta name="description" content="Familias Revit del gemelo digital del Hotel La Fontana: rociadores, iluminación, climatización y mobiliario, listas para descargar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f3ef; --surface:#ffffff; --ink:#1c1a17; --muted:#6b665e; --line:#e4dfd6;
+  --accent:#9c7a3c; --accent-ink:#ffffff; --accent-soft:#f1e8d6; --chip:#ece7de;
+  --shadow:0 1px 2px rgba(28,26,23,.06),0 8px 24px rgba(28,26,23,.06);
+  --r:14px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#151412; --surface:#1e1c19; --ink:#f1ede6; --muted:#a59e93; --line:#2f2c27;
+    --accent:#c9a35c; --accent-ink:#151412; --accent-soft:#2c261b; --chip:#2a2723;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#151412; --surface:#1e1c19; --ink:#f1ede6; --muted:#a59e93; --line:#2f2c27;
+  --accent:#c9a35c; --accent-ink:#151412; --accent-soft:#2c261b; --chip:#2a2723;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:34px;height:34px;border-radius:9px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:600 13px/1 Inter;letter-spacing:.04em}
+.brand b{font:600 19px/1 Fraunces,serif;letter-spacing:-.01em}
+.brand span{display:block;font-size:12px;color:var(--muted);margin-top:3px}
+.search{flex:1;max-width:520px;margin-left:auto;position:relative}
+.search input{width:100%;height:42px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 18px 0 42px;font:inherit;outline:none}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.search svg{position:absolute;left:15px;top:13px;width:16px;height:16px;color:var(--muted)}
+.hero{padding:44px 0 18px}
+.hero h1{font:600 clamp(28px,4vw,42px)/1.1 Fraunces,serif;letter-spacing:-.02em;margin:0 0 10px;max-width:760px}
+.hero p{color:var(--muted);max-width:640px;margin:0}
+.stats{display:flex;gap:28px;margin-top:22px;flex-wrap:wrap}
+.stats div{font-size:13px;color:var(--muted)}
+.stats b{display:block;font:600 22px/1.1 Inter;color:var(--ink)}
+.layout{display:grid;grid-template-columns:230px 1fr;gap:32px;padding:26px 0 70px}
+.layout>*,.dgrid>*{min-width:0}
+body{overflow-x:hidden}
+aside h3{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 10px;font-weight:600}
+.filters{display:flex;flex-direction:column;gap:4px;margin-bottom:26px}
+.filters button{all:unset;cursor:pointer;display:flex;justify-content:space-between;padding:8px 12px;border-radius:9px;color:var(--ink);font-size:14px}
+.filters button:hover{background:var(--chip)}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.filters button small{opacity:.6}
+.toggle{display:flex;align-items:center;gap:10px;font-size:14px;cursor:pointer;user-select:none}
+.toggle input{accent-color:var(--accent);width:16px;height:16px}
+.bar{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease,border-color .2s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:transparent}
+.thumb{aspect-ratio:1/1;background:#fff;display:grid;place-items:center;position:relative}
+.thumb img{width:86%;height:86%;object-fit:contain}
+.badges{position:absolute;top:12px;left:12px;display:flex;gap:6px}
+.badge{font-size:11px;font-weight:600;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);letter-spacing:.02em}
+.badge.dark{background:#1c1a17;color:#fff}
+.card .body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cat{font-size:12px;color:var(--muted)}
+.card h2{font-size:16px;font-weight:600;margin:0;line-height:1.3}
+.card p{margin:0;color:var(--muted);font-size:13.5px;flex:1}
+.meta{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:12px;color:var(--muted)}
+.dl{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 18px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.dl:hover{filter:brightness(1.07)}
+.dl.sm{height:32px;padding:0 13px;font-size:13px}
+.dl svg{width:16px;height:16px}
+.empty{padding:60px 0;text-align:center;color:var(--muted)}
+/* detalle */
+.detail{display:none;padding:30px 0 80px}
+.detail.on{display:block}
+.back{display:inline-flex;gap:8px;align-items:center;color:var(--muted);text-decoration:none;font-size:14px;margin-bottom:22px}
+.back:hover{color:var(--ink)}
+.dgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:start}
+.viewer{background:#fff;border:1px solid var(--line);border-radius:var(--r);aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden}
+.viewer img{width:88%;height:88%;object-fit:contain}
+.viewer.photo img{width:100%;height:100%;object-fit:cover}
+.thumbs{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.thumbs button{all:unset;cursor:pointer;width:76px;height:76px;border-radius:10px;border:1px solid var(--line);background:#fff;overflow:hidden;display:grid;place-items:center}
+.thumbs button[aria-current="true"]{outline:2px solid var(--accent);outline-offset:1px}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.info h1{font:600 clamp(26px,3vw,36px)/1.15 Fraunces,serif;letter-spacing:-.02em;margin:6px 0 10px}
+.code{font:500 12.5px/1 ui-monospace,Consolas,monospace;color:var(--muted);background:var(--chip);padding:6px 9px;border-radius:7px;display:inline-block}
+.info .lead{color:var(--muted);margin:14px 0 22px}
+.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:18px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.actions .file{font-size:13px;color:var(--muted)}
+.actions .file b{display:block;color:var(--ink);font-size:14px;word-break:break-all}
+section.block{margin-top:28px}
+section.block h3{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 10px;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td{padding:10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--muted);width:45%;padding-right:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12.5px;background:var(--chip);padding:5px 10px;border-radius:999px}
+.note{font-size:14px;background:var(--accent-soft);border-radius:12px;padding:14px 16px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr;gap:18px}
+  aside{display:flex;flex-direction:column;gap:8px}
+  .filters{flex-direction:row;flex-wrap:wrap;margin-bottom:8px}
+  .filters button{background:var(--chip);border-radius:999px;padding:7px 13px}
+  aside h3{display:none}
+  .dgrid{grid-template-columns:1fr;gap:26px}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .top .wrap{height:auto;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;gap:12px}
+  .search{max-width:none;flex-basis:100%}
+  .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .card .body{padding:12px}
+  .card p{display:none}
+  .meta .dl{display:none}
+}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <div class="mark">HLF</div>
+      <div><b>Biblioteca BIM</b><span>Gemelo digital · Hotel La Fontana</span></div>
+    </a>
+    <label class="search" aria-label="Buscar familias">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Buscar rociador, bala, rejilla, espejo…">
+    </label>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="catalog">
+    <div class="hero">
+      <h1>Familias Revit hechas para el hotel, listas para descargar</h1>
+      <p>Objetos modelados a partir de las fotos de obra y los renders de diseño. Se instalan al ras del cielo raso, lo perforan como en la construcción real y las paramétricas cambian de medida desde Propiedades.</p>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="layout">
+      <aside>
+        <h3>Categoría</h3>
+        <div class="filters" id="filters"></div>
+        <label class="toggle"><input type="checkbox" id="onlyParam"> Solo paramétricas</label>
+      </aside>
+      <div>
+        <div class="bar"><span id="count"></span><span>Revit 2026 · .rfa</span></div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="detail" id="detail"></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>HLF Biblioteca BIM · Familias propias del gemelo digital del Hotel La Fontana</span>
+    <a href="https://github.com/alejagoguti-cpu/HLF-familias-MEP">Repositorio en GitHub</a>
+  </div>
+</footer>
+
+<script>
+const ICON_DL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const url=p=>p.split('/').map(encodeURIComponent).join('/');
+const fileName=p=>p.split('/').pop();
+const kb=b=>b>1048576?(b/1048576).toFixed(1)+' MB':Math.round(b/1024)+' KB';
+let DATA=[],cat='Todas';
+
+fetch('data/familias.json').then(r=>r.json()).then(d=>{DATA=d;init();route();});
+
+function init(){
+  const cats=['Todas',...new Set(DATA.map(f=>f.categoria))];
+  $('#filters').innerHTML=cats.map(c=>{
+    const n=c==='Todas'?DATA.length:DATA.filter(f=>f.categoria===c).length;
+    return `<button data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)} <small>${n}</small></button>`}).join('');
+  $('#filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;
+    document.querySelectorAll('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));render();};
+  $('#q').oninput=()=>{if(location.hash.startsWith('#/'))location.hash='';render();};
+  $('#onlyParam').onchange=render;
+  const p=DATA.filter(f=>f.parametrica).length, tot=DATA.reduce((a,f)=>a+f.peso,0);
+  $('#stats').innerHTML=`<div><b>${DATA.length}</b>familias</div><div><b>${p}</b>paramétricas</div><div><b>${new Set(DATA.map(f=>f.categoria)).size}</b>categorías</div><div><b>${kb(tot)}</b>en total</div>`;
+  render();
+}
+function render(){
+  const q=$('#q').value.trim().toLowerCase(), only=$('#onlyParam').checked;
+  const list=DATA.filter(f=>(cat==='Todas'||f.categoria===cat)&&(!only||f.parametrica)&&
+    (!q||[f.nombre,f.codigo,f.categoria,f.categoriaRevit,f.resumen].join(' ').toLowerCase().includes(q)));
+  $('#count').textContent=list.length+(list.length===1?' familia':' familias');
+  $('#grid').innerHTML=list.length?list.map(card).join(''):'<div class="empty">No hay familias con ese filtro.</div>';
+}
+function card(f){
+  return `<a class="card" href="#/${f.id}">
+    <div class="thumb"><img src="${url(f.imagen)}" alt="${esc(f.nombre)}" loading="lazy">
+      <div class="badges">${f.parametrica?'<span class="badge">Paramétrica</span>':''}</div></div>
+    <div class="body"><span class="cat">${esc(f.categoria)} · ${esc(f.categoriaRevit)}</span>
+      <h2>${esc(f.nombre)}</h2><p>${esc(f.resumen)}</p>
+      <div class="meta"><span>Revit ${f.revit} · ${kb(f.peso)}</span>
+        <span class="dl sm" onclick="event.preventDefault();event.stopPropagation();download('${f.id}')">${ICON_DL}Descargar</span></div></div></a>`;
+}
+function download(id){
+  const f=DATA.find(x=>x.id===id);const a=document.createElement('a');
+  a.href=url(f.archivo);a.download=fileName(f.archivo);document.body.appendChild(a);a.click();a.remove();
+}
+function route(){
+  const id=location.hash.replace(/^#\//,'');const f=DATA.find(x=>x.id===id);
+  if(!f){$('#detail').classList.remove('on');$('#catalog').style.display='';return;}
+  $('#catalog').style.display='none';$('#detail').classList.add('on');window.scrollTo(0,0);
+  const imgs=[f.imagen,...(f.galeria||[])];
+  const rows=a=>a.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('');
+  $('#detail').innerHTML=`<a class="back" href="#">← Volver al catálogo</a>
+  <div class="dgrid">
+    <div><div class="viewer" id="viewer"><img src="${url(imgs[0])}" alt="${esc(f.nombre)}"></div>
+      <div class="thumbs">${imgs.map((s,i)=>`<button data-i="${i}" aria-current="${i===0}"><img src="${url(s)}" alt=""></button>`).join('')}</div></div>
+    <div class="info">
+      <span class="cat">${esc(f.categoria)} · ${esc(f.categoriaRevit)}</span>
+      <h1>${esc(f.nombre)}</h1>
+      <span class="code">${esc(f.codigo)}</span> ${f.parametrica?'<span class="badge">Paramétrica</span>':''}
+      <p class="lead">${esc(f.descripcion)}</p>
+      <div class="actions"><button class="dl" onclick="download('${f.id}')">${ICON_DL}Descargar .rfa</button>
+        <span class="file"><b>${esc(fileName(f.archivo))}</b>Revit ${f.revit} · ${kb(f.peso)}</span></div>
+      <section class="block"><h3>Medidas</h3><table>${rows(f.medidas)}</table></section>
+      ${f.parametros.length?`<section class="block"><h3>Parámetros editables</h3><table>${rows(f.parametros)}</table></section>`:''}
+      ${f.materiales.length?`<section class="block"><h3>Materiales</h3><div class="tags">${f.materiales.map(m=>`<span>${esc(m)}</span>`).join('')}</div></section>`:''}
+      <section class="block"><h3>Cómo colocarla</h3><div class="note">${esc(f.uso)}</div></section>
+    </div>
+  </div>`;
+  document.querySelectorAll('.thumbs button').forEach(b=>b.onclick=()=>{
+    const i=+b.dataset.i;const v=$('#viewer');v.classList.toggle('photo',i>0);v.querySelector('img').src=url(imgs[i]);
+    document.querySelectorAll('.thumbs button').forEach(x=>x.setAttribute('aria-current',x===b));});
+}
+window.addEventListener('hashchange',route);
+</script>
+</body>
+</html>

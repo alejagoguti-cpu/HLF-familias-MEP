@@ -1,5 +1,9 @@
 # HLF · Familias MEP de cielo raso (Revit 2026)
 
+**Catálogo para ver y descargar las familias:** https://alejagoguti-cpu.github.io/HLF-familias-MEP/
+
+Para agregar una familia: copia el .rfa en `familias/`, su foto en `imagenes/producto/` y añade su ficha en `data/familias.json`.
+
 Familias creadas para el gemelo digital del **Hotel La Fontana – Piso 2** (`HLF_P2-P6.rvt`), modeladas según las fotos de obra y los renders de diseño. Todas se colocan **al ras del cielo raso y lo perforan**, igual que en la construcción real.
 
 ![Rociador y bala desde abajo](imagenes/rociador_y_bala_desde_abajo.png)
