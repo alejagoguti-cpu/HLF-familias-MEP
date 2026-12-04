@@ -1,0 +1,38 @@
+# HLF · Familias MEP de cielo raso (Revit 2026)
+
+Familias creadas para el gemelo digital del **Hotel La Fontana – Piso 2** (`HLF_P2-P6.rvt`), modeladas según las fotos de obra y los renders de diseño. Todas se colocan **al ras del cielo raso y lo perforan**, igual que en la construcción real.
+
+![Rociador y bala desde abajo](imagenes/rociador_y_bala_desde_abajo.png)
+
+## Familias
+
+| Archivo | Categoría | Qué es | Medidas |
+|---|---|---|---|
+| `familias/HLF-ROCIADOR COLGANTE ESCUDO.rfa` | Rociadores | Rociador colgante con escudo redondo blanco y tapa protectora roja-naranja con ranura (como en obra) | Escudo Ø78 mm · cuelga 58 mm · hueco en cielo Ø50 mm · niple cromado Ø27 hacia la red |
+| `familias/HLF-BALA LED EMPOTRADA.rfa` | Luminarias | Bala LED empotrada: aro blanco, reflector gris escalonado hundido y lámpara al fondo | Aro Ø100 mm (2 mm bajo el cielo) · abertura Ø62 · profundidad 75 mm · hueco en cielo Ø64 mm |
+| `familias/HLF-REJILLA LINEAL PARAMETRICA.rfa` | Terminales de aire | Rejilla lineal de lamas horizontales, **paramétrica** | Parámetros de ejemplar **Largo** y **Alto** (medida total del marco); las lamas se reparten solas |
+
+### Cómo usarlas
+- **Rociador y bala**: no son alojadas. El origen es la **cara inferior del cielo raso**: coloca en el nivel y pon *Elevación desde el nivel* = altura del cielo (ej. 2.10 m en hall/baño, 2.40 m en habitación). Luego **Modificar › Cortar geometría** (o `InstanceVoidCutUtils.AddInstanceVoidCut`) sobre el cielo para abrir el hueco. Las familias tienen activado *Cortar con vacíos al cargar*.
+- **Rejilla lineal**: la familia es de cielo; para ponerla en un muro/faldón se gira −90° sobre su eje X (cara hacia el recinto). El vano en el drywall se hace con una abertura de muro del tamaño del cuello (`Largo − 57 mm` × `Alto − 57 mm`). Si cambias Largo/Alto, actualiza el vano.
+- La rejilla se derivó de la familia de fabricante *L-BG (BIMobject)*: se reemplazaron las fórmulas `Listed Size A/B` por `Largo − 0.135'` / `Alto − 0.135'`. Puede mostrar avisos de "restricciones entre geometría" que vienen de la familia original y no afectan.
+
+### Materiales (con apariencia para vista Realista)
+`HLF-ROCIADOR ESCUDO BLANCO`, `HLF-ROCIADOR TAPA ROJA`, `HLF-ROCIADOR CUERPO CROMO`, `HLF-ROCIADOR COPA GRIS`, `HLF-ROCIADOR RANURA OSCURA`, `HLF-BALA ARO BLANCO`, `HLF-BALA REFLECTOR GRIS`, `HLF-BALA REFLECTOR OSCURO`, `HLF-BALA LAMPARA`.
+
+## Esquema aplicado (habitación 215, referencia para las demás)
+- **Hall de entrada** (desde la puerta): rociador → bala → rejilla de retorno, como en la foto de obra.
+- **Baño**: 3 balas en las posiciones del modelo de redes (ducha, sanitario, lavamanos).
+- **Habitación**: 4 balas en cuadrícula 2×2 (como el render de diseño) + 1 bala sobre el bar (en el dintel del closet, h 1.95 m).
+- **Faldón**: rejilla lineal horizontal entre cornisa y media caña.
+
+![Cielo de la 215 desde abajo](imagenes/hab215_cielo_desde_abajo.png)
+
+## Scripts (`scripts/`)
+Python para Revit (ejecutados vía Horizun/pyRevit, IronPython) que generan y colocan las familias:
+- `rociador_crear_familia.py`, `bala_crear_familia.py` – crean las familias desde la plantilla *Metric Generic Model*.
+- `rejilla_hacer_parametrica.py` – copia la L-BG y le agrega Largo/Alto.
+- `bala_colocar_con_corte.py` – coloca balas y perfora el cielo.
+- `huecos_rociador_y_rejilla.py` – agrega el vacío al rociador y el vano de la rejilla.
+
+Las rutas dentro de los scripts son las del equipo de trabajo; ajústalas antes de usarlos.
