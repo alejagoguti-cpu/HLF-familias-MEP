@@ -1304,5 +1304,85 @@
     "revit": "2026",
     "peso": 458752,
     "galeria": []
+  },
+  {
+    "id": "tv-led-55-pared",
+    "nombre": "TV LED 55\" de pared",
+    "codigo": "HLF-TV LED 55 PARED",
+    "archivo": "familias/HLF-TV LED 55 PARED.rfa",
+    "categoria": "Habitación · equipos",
+    "categoriaRevit": "Equipos eléctricos",
+    "parametrica": false,
+    "imagen": "imagenes/producto/tv-led-55-pared.png",
+    "resumen": "Televisor delgado 1232 × 712 mm, marco negro mate, pantalla negra brillante y soporte de pared de 35 mm.",
+    "descripcion": "Según la foto de obra: va sobre el panel de madera, frente a las camas. El soporte lo separa del panel, así no choca con la toma de datos.",
+    "medidas": [
+      [
+        "Pantalla",
+        "1232 × 712 mm"
+      ],
+      [
+        "Fondo total",
+        "83 mm (soporte 35 mm)"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-TV MARCO NEGRO MATE",
+      "HLF-TV PANTALLA NEGRA BRILLANTE",
+      "HLF-TV SOPORTE ACERO NEGRO"
+    ],
+    "uso": "Basada en plano de trabajo: colocar en la cara del muro o panel.",
+    "revit": "2026",
+    "peso": 458752,
+    "galeria": []
+  },
+  {
+    "id": "cortina-enrollable-screen",
+    "nombre": "Cortina enrollable screen blanca",
+    "codigo": "HLF-CORTINA ENROLLABLE SCREEN",
+    "archivo": "familias/HLF-CORTINA ENROLLABLE SCREEN.rfa",
+    "categoria": "Habitación · ventanas",
+    "categoriaRevit": "Modelos genéricos",
+    "parametrica": true,
+    "imagen": "imagenes/producto/cortina-enrollable-screen.png",
+    "resumen": "Cortina enrollable con tubo en el cajillo, tela screen blanca hasta el piso y barra inferior de aluminio.",
+    "descripcion": "Según la foto de obra: van de muro a muro en el cajillo de la ventana, desde el tubo hasta 1 cm del piso. En la 215 son dos paños de 1513 mm.",
+    "medidas": [
+      [
+        "Ancho por defecto",
+        "1500 mm"
+      ],
+      [
+        "Alto por defecto",
+        "2000 mm"
+      ],
+      [
+        "Tubo",
+        "Ø44 mm"
+      ],
+      [
+        "Barra inferior",
+        "28 × 14 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Ancho cortina",
+        "Ejemplar"
+      ],
+      [
+        "Alto cortina",
+        "Ejemplar"
+      ]
+    ],
+    "materiales": [
+      "HLF-CORTINA SCREEN BLANCO",
+      "HLF-CORTINA ALUMINIO BLANCO"
+    ],
+    "uso": "El origen está en el tubo (arriba): colocar a la altura del cajillo y ajustar el alto hasta el piso.",
+    "revit": "2026",
+    "peso": 462848,
+    "galeria": []
   }
 ]
