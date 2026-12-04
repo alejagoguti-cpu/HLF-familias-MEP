@@ -1384,5 +1384,100 @@
     "revit": "2026",
     "peso": 462848,
     "galeria": []
+  },
+  {
+    "id": "nicho-ducha-marmol",
+    "nombre": "Nicho de ducha en mármol con marco de acero",
+    "codigo": "HLF-NICHO DUCHA MARMOL MARCO ACERO",
+    "archivo": "familias/bano/HLF-NICHO DUCHA MARMOL MARCO ACERO.rfa",
+    "categoria": "Baño · accesorios",
+    "categoriaRevit": "Modelos genéricos",
+    "parametrica": false,
+    "imagen": "imagenes/producto/nicho-ducha-marmol.png",
+    "resumen": "Nicho empotrado de 30 × 50 cm y 10 cm de fondo, con fondo y bordes de mármol gris y marco de acero inoxidable cepillado.",
+    "descripcion": "Según la foto de obra (baño de la 225). Trae un vacío que perfora el enchape y el muro para quedar empotrado de verdad.",
+    "medidas": [
+      [
+        "Hueco",
+        "300 × 500 mm"
+      ],
+      [
+        "Fondo",
+        "100 mm"
+      ],
+      [
+        "Marco",
+        "12 mm"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-NICHO MARMOL GRIS",
+      "HLF-ACERO INOX CEPILLADO"
+    ],
+    "uso": "Basada en plano de trabajo y con corte por vacío: colocar en la cara del muro de la ducha y usar Cortar geometría sobre el enchape y la mampostería.",
+    "revit": "2026",
+    "peso": 462848,
+    "galeria": []
+  },
+  {
+    "id": "portarrollos-negro",
+    "nombre": "Portarrollos negro mate",
+    "codigo": "HLF-PORTARROLLOS NEGRO MATE",
+    "archivo": "familias/bano/HLF-PORTARROLLOS NEGRO MATE.rfa",
+    "categoria": "Baño · accesorios",
+    "categoriaRevit": "Modelos genéricos",
+    "parametrica": false,
+    "imagen": "imagenes/producto/portarrollos-negro.png",
+    "resumen": "Portarrollos de barra en negro mate con roseta rectangular.",
+    "descripcion": "Según la foto de obra (baño de la 225): en el muro al lado del sanitario, a 0.75 m.",
+    "medidas": [
+      [
+        "Roseta",
+        "24 × 60 mm"
+      ],
+      [
+        "Barra",
+        "150 mm"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-ACCESORIO NEGRO MATE"
+    ],
+    "uso": "Basada en plano de trabajo: colocar en la cara del muro junto al sanitario.",
+    "revit": "2026",
+    "peso": 458752,
+    "galeria": []
+  },
+  {
+    "id": "gancho-toalla-cromo",
+    "nombre": "Gancho para toalla cromado",
+    "codigo": "HLF-GANCHO TOALLA CROMO",
+    "archivo": "familias/bano/HLF-GANCHO TOALLA CROMO.rfa",
+    "categoria": "Baño · accesorios",
+    "categoriaRevit": "Modelos genéricos",
+    "parametrica": false,
+    "imagen": "imagenes/producto/gancho-toalla-cromo.png",
+    "resumen": "Gancho cromado de roseta cuadrada para toalla.",
+    "descripcion": "Según la foto de obra (baño de la 225): en el muro junto al sanitario, a 1.15 m.",
+    "medidas": [
+      [
+        "Roseta",
+        "30 × 30 mm"
+      ],
+      [
+        "Saliente",
+        "62 mm"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-CROMO BRILLANTE"
+    ],
+    "uso": "Basada en plano de trabajo: colocar en la cara del muro.",
+    "revit": "2026",
+    "peso": 454656,
+    "galeria": []
   }
 ]
