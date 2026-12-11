@@ -1,54 +1,10 @@
 [
   {
-    "id": "rociador-colgante-escudo",
-    "nombre": "Rociador colgante con escudo",
-    "codigo": "HLF-ROCIADOR COLGANTE ESCUDO",
-    "archivo": "familias/HLF-ROCIADOR COLGANTE ESCUDO.rfa",
-    "categoria": "Protección contra incendio",
-    "categoriaRevit": "Rociadores",
-    "parametrica": false,
-    "revit": "2026",
-    "peso": 475136,
-    "imagen": "imagenes/producto/rociador.png",
-    "galeria": [
-      "imagenes/rociador_y_bala_desde_abajo.png"
-    ],
-    "resumen": "Rociador colgante con escudo redondo blanco y tapa protectora rojo-naranja con ranura, tal como está instalado en obra.",
-    "descripcion": "Modelado a partir de la foto de obra del hall de entrada. Se coloca al ras del cielo raso y lo perfora: el hueco de Ø50 mm queda tapado por el escudo de Ø78 mm y el niple cromado sube hacia la red de rociadores.",
-    "medidas": [
-      [
-        "Escudo",
-        "Ø 78 mm"
-      ],
-      [
-        "Cuelga bajo el cielo",
-        "58 mm"
-      ],
-      [
-        "Hueco en cielo raso",
-        "Ø 50 mm"
-      ],
-      [
-        "Niple",
-        "Ø 27 mm × 300 mm"
-      ]
-    ],
-    "parametros": [],
-    "materiales": [
-      "HLF-ROCIADOR ESCUDO BLANCO",
-      "HLF-ROCIADOR TAPA ROJA",
-      "HLF-ROCIADOR CUERPO CROMO",
-      "HLF-ROCIADOR COPA GRIS",
-      "HLF-ROCIADOR RANURA OSCURA"
-    ],
-    "uso": "No alojada. Origen = cara inferior del cielo raso. Colocar en el nivel con «Elevación desde el nivel» = altura del cielo y luego Modificar › Cortar geometría sobre el cielo para abrir el hueco."
-  },
-  {
     "id": "bala-led-empotrada",
     "nombre": "Bala LED empotrada",
     "codigo": "HLF-BALA LED EMPOTRADA",
-    "archivo": "familias/HLF-BALA LED EMPOTRADA.rfa",
-    "categoria": "Iluminación",
+    "archivo": "familias/electrica/HLF-BALA LED EMPOTRADA.rfa",
+    "categoria": "Red eléctrica",
     "categoriaRevit": "Luminarias",
     "parametrica": false,
     "revit": "2026",
@@ -85,7 +41,968 @@
       "HLF-BALA REFLECTOR OSCURO",
       "HLF-BALA LAMPARA"
     ],
-    "uso": "No alojada. Origen = cara inferior del cielo raso (o del dintel). Colocar con «Elevación desde el nivel» = altura del cielo y Cortar geometría sobre el cielo."
+    "uso": "No alojada. Origen = cara inferior del cielo raso (o del dintel). Colocar con «Elevación desde el nivel» = altura del cielo y Cortar geometría sobre el cielo.",
+    "subcategoria": "Iluminación"
+  },
+  {
+    "id": "interruptor-triple-horizontal",
+    "nombre": "Interruptor triple gris grafito horizontal",
+    "codigo": "Triple_Switch_Black_Horizontal",
+    "archivo": "familias/electrica/Triple_Switch_Black_Horizontal.rfa",
+    "imagen": "imagenes/producto/interruptor-triple-horizontal.png",
+    "resumen": "Placa gris grafito de tres teclas con puntos LED, 120 × 80 mm.",
+    "medidas": [
+      [
+        "Placa",
+        "120 × 80 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Width / Height",
+        "Tamaño de la placa (tipo)"
+      ],
+      [
+        "Depth",
+        "Profundidad (tipo)"
+      ],
+      [
+        "Rocker Length / Gap",
+        "Teclas (tipo)"
+      ],
+      [
+        "Frame Border / Margin",
+        "Marco (tipo)"
+      ],
+      [
+        "LED Spacing / Offset",
+        "Puntos LED (tipo)"
+      ],
+      [
+        "Bevel",
+        "Bisel (tipo)"
+      ]
+    ],
+    "categoria": "Red eléctrica",
+    "categoriaRevit": "Aparatos eléctricos",
+    "parametrica": true,
+    "materiales": [],
+    "descripcion": "Placa negra de tres teclas con puntos LED, 120 × 80 mm. Familia propia basada en plano de trabajo; en el hotel va en la cabecera (junto a cada cama), en el hall de entrada y en el baño, en las mismas posiciones del modelo de redes.",
+    "uso": "Basada en plano de trabajo: colocar sobre la cara visible del muro (pintura, panel de cabecera o enchape) eligiendo \"Colocar en cara\".",
+    "revit": "2026",
+    "peso": 585728,
+    "galeria": [],
+    "subcategoria": "Eléctrico"
+  },
+  {
+    "id": "interruptor-triple-vertical",
+    "nombre": "Interruptor triple gris grafito vertical",
+    "codigo": "Triple_Switch_Black_Vertical",
+    "archivo": "familias/electrica/Triple_Switch_Black_Vertical.rfa",
+    "imagen": "imagenes/producto/interruptor-triple-vertical.png",
+    "resumen": "Placa gris grafito de tres teclas con puntos LED, 80 × 120 mm.",
+    "medidas": [
+      [
+        "Placa",
+        "80 × 120 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Width / Height",
+        "Tamaño de la placa (tipo)"
+      ],
+      [
+        "Depth",
+        "Profundidad (tipo)"
+      ],
+      [
+        "Rocker Length / Gap",
+        "Teclas (tipo)"
+      ],
+      [
+        "Frame Border / Margin",
+        "Marco (tipo)"
+      ],
+      [
+        "LED Spacing / Offset",
+        "Puntos LED (tipo)"
+      ],
+      [
+        "Bevel",
+        "Bisel (tipo)"
+      ]
+    ],
+    "categoria": "Red eléctrica",
+    "categoriaRevit": "Aparatos eléctricos",
+    "parametrica": true,
+    "materiales": [],
+    "descripcion": "Placa negra de tres teclas con puntos LED, 80 × 120 mm. Familia propia basada en plano de trabajo; en el hotel va en la cabecera (junto a cada cama), en el hall de entrada y en el baño, en las mismas posiciones del modelo de redes.",
+    "uso": "Basada en plano de trabajo: colocar sobre la cara visible del muro (pintura, panel de cabecera o enchape) eligiendo \"Colocar en cara\".",
+    "revit": "2026",
+    "peso": 581632,
+    "galeria": [],
+    "subcategoria": "Eléctrico"
+  },
+  {
+    "id": "toma-doble-horizontal",
+    "nombre": "Toma doble gris grafito horizontal",
+    "codigo": "Duplex_Outlet_Black_Horizontal",
+    "archivo": "familias/electrica/Duplex_Outlet_Black_Horizontal.rfa",
+    "imagen": "imagenes/producto/toma-doble-horizontal.png",
+    "resumen": "Toma doble en placa gris grafito, 120 × 80 mm.",
+    "medidas": [
+      [
+        "Placa",
+        "120 × 80 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Ancho / Alto",
+        "Tamaño de la placa (tipo)"
+      ],
+      [
+        "Profundidad",
+        "Tipo"
+      ],
+      [
+        "Margen marco",
+        "Tipo"
+      ],
+      [
+        "Junta modulo",
+        "Tipo"
+      ],
+      [
+        "Bisel",
+        "Tipo"
+      ]
+    ],
+    "categoria": "Red eléctrica",
+    "categoriaRevit": "Aparatos eléctricos",
+    "parametrica": true,
+    "materiales": [],
+    "descripcion": "Toma doble en placa negra, 120 × 80 mm. Familia propia basada en plano de trabajo; en el hotel va en la cabecera (junto a cada cama), en el hall de entrada y en el baño, en las mismas posiciones del modelo de redes.",
+    "uso": "Basada en plano de trabajo: colocar sobre la cara visible del muro (pintura, panel de cabecera o enchape) eligiendo \"Colocar en cara\".",
+    "revit": "2026",
+    "peso": 495616,
+    "galeria": [],
+    "subcategoria": "Eléctrico"
+  },
+  {
+    "id": "toma-doble-vertical",
+    "nombre": "Toma doble gris grafito vertical",
+    "codigo": "Duplex_Outlet_Black_Vertical",
+    "archivo": "familias/electrica/Duplex_Outlet_Black_Vertical.rfa",
+    "imagen": "imagenes/producto/toma-doble-vertical.png",
+    "resumen": "Toma doble en placa gris grafito, 80 × 120 mm.",
+    "medidas": [
+      [
+        "Placa",
+        "80 × 120 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Ancho / Alto",
+        "Tamaño de la placa (tipo)"
+      ],
+      [
+        "Profundidad",
+        "Tipo"
+      ],
+      [
+        "Margen marco",
+        "Tipo"
+      ],
+      [
+        "Junta modulo",
+        "Tipo"
+      ],
+      [
+        "Bisel",
+        "Tipo"
+      ]
+    ],
+    "categoria": "Red eléctrica",
+    "categoriaRevit": "Aparatos eléctricos",
+    "parametrica": true,
+    "materiales": [],
+    "descripcion": "Toma doble en placa negra, 80 × 120 mm. Familia propia basada en plano de trabajo; en el hotel va en la cabecera (junto a cada cama), en el hall de entrada y en el baño, en las mismas posiciones del modelo de redes.",
+    "uso": "Basada en plano de trabajo: colocar sobre la cara visible del muro (pintura, panel de cabecera o enchape) eligiendo \"Colocar en cara\".",
+    "revit": "2026",
+    "peso": 495616,
+    "galeria": [],
+    "subcategoria": "Eléctrico"
+  },
+  {
+    "id": "toma-datos-tv",
+    "nombre": "Toma de datos TV (coaxial + red) gris",
+    "codigo": "HLF-TOMA DATOS TV GRIS",
+    "archivo": "familias/electrica/HLF-TOMA DATOS TV GRIS.rfa",
+    "categoria": "Red eléctrica",
+    "categoriaRevit": "Dispositivos de datos",
+    "parametrica": true,
+    "imagen": "imagenes/producto/toma-datos-tv.png",
+    "resumen": "Placa gris grafito con conector coaxial tipo F y puerto de red, detrás del TV.",
+    "descripcion": "Modelada según la foto de obra: placa gris grafito de 120 × 80 mm con módulo central, puerto de red redondo, conector coaxial F cromado y etiqueta. Va detrás del TV, bajo el soporte, junto a la toma doble.",
+    "medidas": [
+      [
+        "Placa",
+        "120 × 80 × 8 mm"
+      ],
+      [
+        "Conector F",
+        "sobresale 13 mm"
+      ]
+    ],
+    "parametros": [
+      [
+        "Ancho",
+        "Tipo"
+      ],
+      [
+        "Alto",
+        "Tipo"
+      ],
+      [
+        "Material placa",
+        "Tipo"
+      ]
+    ],
+    "materiales": [
+      "HLF-PLACA GRIS GRAFITO",
+      "HLF-PLACA MODULO GRIS",
+      "HLF-PLACA PUERTO NEGRO",
+      "HLF-PLACA CONECTOR CROMO"
+    ],
+    "uso": "Basada en plano de trabajo (sin «Siempre vertical»): Colocar en cara del muro o panel; el puerto de red queda a la izquierda.",
+    "revit": "2026",
+    "peso": 475136,
+    "galeria": [],
+    "subcategoria": "Eléctrico"
+  },
+  {
+    "id": "lampara-lectura-laton",
+    "nombre": "Lámpara de lectura LED en latón",
+    "codigo": "HLF-LAMPARA LECTURA LED LATON",
+    "archivo": "familias/electrica/HLF-LAMPARA LECTURA LED LATON.rfa",
+    "categoria": "Red eléctrica",
+    "categoriaRevit": "Luminarias",
+    "parametrica": false,
+    "imagen": "imagenes/producto/lampara-lectura-laton.png",
+    "resumen": "Lector LED de cabecero: disco de latón cepillado a muro y brazo cilíndrico hacia abajo.",
+    "descripcion": "Según la foto de obra: va en el panel del cabecero, encima del aplique y del lado de la cama, unos 35 cm sobre el interruptor. Basada en plano de trabajo.",
+    "medidas": [
+      [
+        "Disco a muro",
+        "Ø 64 mm"
+      ],
+      [
+        "Brazo",
+        "Ø 16 × 104 mm"
+      ],
+      [
+        "Sobresale",
+        "30 mm"
+      ],
+      [
+        "Altura en 215",
+        "1.10 m al centro del disco"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-LATON CEPILLADO",
+      "HLF-LENTE LED BLANCO"
+    ],
+    "uso": "Colocar en la cara del panel del cabecero con dirección de referencia horizontal; el brazo queda hacia abajo.",
+    "revit": "2026",
+    "peso": 458752,
+    "galeria": [],
+    "subcategoria": "Iluminación"
+  },
+  {
+    "id": "aplique-cabecero-laton",
+    "nombre": "Aplique de cabecero en latón",
+    "codigo": "HLF-APLIQUE CABECERO LATON",
+    "archivo": "familias/electrica/HLF-APLIQUE CABECERO LATON.rfa",
+    "categoria": "Red eléctrica",
+    "categoriaRevit": "Luminarias",
+    "parametrica": false,
+    "imagen": "imagenes/hab215_cabecero_mesa_noche.png",
+    "resumen": "Aplique de muro: disco de latón, brazo y pantalla cónica ancha de latón cepillado.",
+    "descripcion": "Según la foto de obra (reemplaza la lámpara colgante): disco Ø104 a muro, brazo de 160 mm y varilla que baja a una pantalla cónica Ø280 con difusor blanco. Va centrado sobre el par interruptor + toma de cada mesa de noche.",
+    "medidas": [
+      [
+        "Disco",
+        "Ø 104 mm"
+      ],
+      [
+        "Pantalla",
+        "Ø 280 mm"
+      ],
+      [
+        "Sobresale",
+        "≈ 300 mm"
+      ],
+      [
+        "Altura en 215",
+        "0.99 m al centro del disco"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-LATON CEPILLADO",
+      "HLF-LENTE LED BLANCO"
+    ],
+    "uso": "Basada en plano de trabajo: colocar en la cara del panel del cabecero con dirección de referencia horizontal.",
+    "revit": "2026",
+    "peso": 458752,
+    "galeria": [],
+    "subcategoria": "Iluminación"
+  },
+  {
+    "id": "tv-led-55-pared",
+    "nombre": "TV LED 55\" de pared",
+    "codigo": "HLF-TV LED 55 PARED",
+    "archivo": "familias/electrica/HLF-TV LED 55 PARED.rfa",
+    "categoria": "Red eléctrica",
+    "categoriaRevit": "Equipos eléctricos",
+    "parametrica": false,
+    "imagen": "imagenes/producto/tv-led-55-pared.png",
+    "resumen": "Televisor delgado 1232 × 712 mm, marco negro mate, pantalla negra brillante y soporte de pared de 35 mm.",
+    "descripcion": "Según la foto de obra: va sobre el panel de madera, frente a las camas. El soporte lo separa del panel, así no choca con la toma de datos.",
+    "medidas": [
+      [
+        "Pantalla",
+        "1232 × 712 mm"
+      ],
+      [
+        "Fondo total",
+        "83 mm (soporte 35 mm)"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-TV MARCO NEGRO MATE",
+      "HLF-TV PANTALLA NEGRA BRILLANTE",
+      "HLF-TV SOPORTE ACERO NEGRO"
+    ],
+    "uso": "Basada en plano de trabajo: colocar en la cara del muro o panel.",
+    "revit": "2026",
+    "peso": 458752,
+    "galeria": [],
+    "subcategoria": "Habitación · equipos"
+  },
+  {
+    "parametrica": false,
+    "revit": "2026",
+    "peso": 499712,
+    "galeria": [],
+    "parametros": [],
+    "materiales": [],
+    "id": "tablero-electrico-central",
+    "nombre": "Tablero eléctrico central",
+    "codigo": "ASB_Tablero_Electrico_Central_LOD500",
+    "archivo": "familias/electrica/ASB_Tablero_Electrico_Central_LOD500.rfa",
+    "categoria": "Red eléctrica",
+    "subcategoria": "Tableros y protecciones",
+    "categoriaRevit": "Equipos eléctricos",
+    "imagen": "imagenes/producto/tablero-electrico-central.png",
+    "resumen": "Tablero de distribución empotrable LOD 500 con barras y espacio para breakers, listo para circuitos.",
+    "descripcion": "Familia de equipo eléctrico con parámetros de tablero de Revit (nombre de panel, sistema de distribución, potencia de disyuntor principal, prefijo de circuito). Usada en el cuarto técnico del piso 2 junto con los breakers termomagnéticos.",
+    "medidas": [
+      [
+        "Ancho",
+        "360 mm"
+      ],
+      [
+        "Alto",
+        "370 mm"
+      ],
+      [
+        "Fondo",
+        "102 mm"
+      ]
+    ],
+    "uso": "Colocar en el muro del cuarto técnico; asignar Nombre de panel y Sistema de distribución en Propiedades para poder crear circuitos."
+  },
+  {
+    "parametrica": false,
+    "revit": "2026",
+    "peso": 495616,
+    "galeria": [],
+    "parametros": [],
+    "materiales": [],
+    "id": "breaker-termomagnetico",
+    "nombre": "Breaker termomagnético",
+    "codigo": "ASB_Breaker_Termomagnetico_LOD500",
+    "archivo": "familias/electrica/ASB_Breaker_Termomagnetico_LOD500.rfa",
+    "categoria": "Red eléctrica",
+    "subcategoria": "Tableros y protecciones",
+    "categoriaRevit": "Equipos eléctricos",
+    "imagen": "imagenes/producto/breaker-termomagnetico.png",
+    "resumen": "Interruptor termomagnético (breaker) LOD 500 para montar dentro del tablero central.",
+    "descripcion": "Breaker modular con palanca de accionamiento, modelado para ir dentro del tablero eléctrico central. En el modelo hay 20 unidades.",
+    "medidas": [
+      [
+        "Ancho",
+        "76 mm"
+      ],
+      [
+        "Fondo",
+        "68 mm"
+      ],
+      [
+        "Alto",
+        "25 mm"
+      ]
+    ],
+    "uso": "Colocar dentro del tablero eléctrico central, alineado con el riel."
+  },
+  {
+    "parametrica": false,
+    "revit": "2026",
+    "peso": 495616,
+    "galeria": [],
+    "parametros": [],
+    "materiales": [],
+    "id": "caja-paso-4x4",
+    "nombre": "Caja de paso galvanizada 4×4",
+    "codigo": "ASB_Caja_Paso_Galvanizada_4x4_LOD500",
+    "archivo": "familias/electrica/ASB_Caja_Paso_Galvanizada_4x4_LOD500.rfa",
+    "categoria": "Red eléctrica",
+    "subcategoria": "Canalización",
+    "categoriaRevit": "Aparatos eléctricos",
+    "imagen": "imagenes/producto/caja-paso-4x4.png",
+    "resumen": "Caja de paso galvanizada 4×4\" con tapa atornillada y salidas para tubería conduit.",
+    "descripcion": "Caja metálica galvanizada para empalmes y derivaciones de la red eléctrica, con salidas arriba y abajo para conduit.",
+    "medidas": [
+      [
+        "Ancho",
+        "104 mm"
+      ],
+      [
+        "Alto",
+        "134 mm"
+      ],
+      [
+        "Fondo",
+        "64 mm"
+      ]
+    ],
+    "uso": "Colocar sobre el muro o la placa en el recorrido del conduit; conectar los tubos a las salidas superior e inferior."
+  },
+  {
+    "parametrica": false,
+    "revit": "2026",
+    "peso": 593920,
+    "galeria": [],
+    "parametros": [],
+    "materiales": [],
+    "id": "lampara-esferas-laton",
+    "nombre": "Lámpara colgante esferas latón (hall)",
+    "codigo": "HLF-HALL LAMPARA ESFERAS LATON",
+    "archivo": "familias/electrica/HLF-HALL LAMPARA ESFERAS LATON.rfa",
+    "categoria": "Red eléctrica",
+    "subcategoria": "Iluminación",
+    "categoriaRevit": "Luminarias",
+    "imagen": "imagenes/producto/lampara-esferas-laton.png",
+    "resumen": "Lámpara colgante de brazos en latón con esferas de vidrio opal, para el hall de piso.",
+    "descripcion": "Luminaria decorativa del hall: florón redondo en latón, vástago central y brazos que sostienen siete esferas opalinas a distintas alturas.",
+    "medidas": [
+      [
+        "Diámetro",
+        "≈ 615 mm"
+      ],
+      [
+        "Alto total",
+        "810 mm"
+      ]
+    ],
+    "uso": "No alojada. Colocar en el nivel con «Elevación desde el nivel» para que el florón quede al ras del cielo raso."
+  },
+  {
+    "parametrica": false,
+    "revit": "2026",
+    "peso": 548864,
+    "galeria": [],
+    "parametros": [],
+    "materiales": [],
+    "id": "tv-pantalla-plana-47",
+    "nombre": "TV pantalla plana 47\"",
+    "codigo": "Flat_Screen_TV_Television_11479",
+    "archivo": "familias/electrica/Flat_Screen_TV_Television_11479.rfa",
+    "categoria": "Red eléctrica",
+    "subcategoria": "Habitación · equipos",
+    "categoriaRevit": "Equipos eléctricos",
+    "imagen": "imagenes/producto/tv-pantalla-plana.png",
+    "resumen": "Televisor de pantalla plana de 47\" para muro.",
+    "descripcion": "Televisor genérico de pantalla plana, usado en el piso 1. Para las habitaciones del piso 2 se usa la familia HLF-TV LED 55 PARED.",
+    "medidas": [
+      [
+        "Ancho",
+        "1067 mm"
+      ],
+      [
+        "Alto",
+        "693 mm"
+      ],
+      [
+        "Fondo",
+        "30 mm"
+      ]
+    ],
+    "uso": "Colocar contra el muro a la altura de montaje deseada."
+  },
+  {
+    "id": "registro-valvulas",
+    "nombre": "Registro de válvulas 130 × 130",
+    "codigo": "HLF-REGISTRO VALVULAS 130x130",
+    "archivo": "familias/sanitaria/HLF-REGISTRO VALVULAS 130x130.rfa",
+    "categoria": "Red sanitaria",
+    "categoriaRevit": "Modelos genéricos",
+    "parametrica": false,
+    "imagen": "imagenes/producto/registro.png",
+    "resumen": "Tapa de registro para las válvulas de corte del baño, empotrada en el enchape.",
+    "descripcion": "Registro de 130 × 130 mm frente a las válvulas de agua fría y caliente de cada baño. Corta el muro con un vacío sin adjuntar.",
+    "medidas": [
+      [
+        "Tapa",
+        "130 × 130 mm"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [],
+    "uso": "No alojada. Colocar sobre la cara del enchape frente a las válvulas y Cortar geometría sobre el muro.",
+    "revit": "2026",
+    "peso": 536576,
+    "galeria": [],
+    "subcategoria": "Baño · accesorios"
+  },
+  {
+    "id": "kohler-griferia-lavamanos",
+    "nombre": "Grifería de lavamanos Kohler Taut",
+    "codigo": "KOHLER_Taut_K-37885-4-CP",
+    "archivo": "familias/sanitaria/KOHLER_Taut_K-37885-4-CP.rfa",
+    "categoria": "Red sanitaria",
+    "categoriaRevit": "Aparatos sanitarios",
+    "parametrica": true,
+    "imagen": "imagenes/producto/kohler-griferia-lavamanos.png",
+    "resumen": "Monocontrol de mesón con mangueras y desagüe que se ajustan al espesor del mesón.",
+    "descripcion": "Monocontrol de mesón con mangueras y desagüe que se ajustan al espesor del mesón. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Espesor del mesón",
+        "Ejemplar"
+      ],
+      [
+        "Distancia desagüe",
+        "Ejemplar"
+      ],
+      [
+        "Profundidad desagüe",
+        "Ejemplar"
+      ],
+      [
+        "Alcance del caño",
+        "Tipo"
+      ],
+      [
+        "Altura total",
+        "Tipo"
+      ],
+      [
+        "Longitud mangueras",
+        "Tipo"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 696320,
+    "galeria": [],
+    "subcategoria": "Grifería y aparatos"
+  },
+  {
+    "id": "kohler-mezclador-ducha",
+    "nombre": "Mezclador de ducha Kohler Pitch",
+    "codigo": "Shower-Shower_Trim-KOHLER-Pitch-K-TLS97077",
+    "archivo": "familias/sanitaria/Shower-Shower_Trim-KOHLER-Pitch-K-TLS97077.rfa",
+    "categoria": "Red sanitaria",
+    "categoriaRevit": "Aparatos sanitarios",
+    "parametrica": true,
+    "imagen": "imagenes/producto/kohler-mezclador-ducha.png",
+    "resumen": "Placa y manija del mezclador de la ducha, en cromo o latón cepillado.",
+    "descripcion": "Placa y manija del mezclador de la ducha, en cromo o latón cepillado. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Distance To Showerarm",
+        "Ejemplar"
+      ],
+      [
+        "Panel Thickness",
+        "Tipo"
+      ],
+      [
+        "Handle Clearance",
+        "Tipo"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 917504,
+    "galeria": [],
+    "subcategoria": "Grifería y aparatos"
+  },
+  {
+    "id": "kohler-ducha-lluvia",
+    "nombre": "Ducha tipo lluvia Kohler Awaken",
+    "codigo": "Shower-Rainhead-KOHLER-Awaken-K-76464_LIBRE",
+    "archivo": "familias/sanitaria/Shower-Rainhead-KOHLER-Awaken-K-76464_LIBRE.rfa",
+    "categoria": "Red sanitaria",
+    "categoriaRevit": "Aparatos sanitarios",
+    "parametrica": true,
+    "imagen": "imagenes/producto/kohler-ducha-lluvia.png",
+    "resumen": "Regadera tipo lluvia instalada bajo el cielo de la ducha.",
+    "descripcion": "Regadera tipo lluvia instalada bajo el cielo de la ducha. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 569344,
+    "galeria": [],
+    "subcategoria": "Grifería y aparatos"
+  },
+  {
+    "id": "kohler-codo-pared",
+    "nombre": "Codo de salida a muro Kohler Beitou",
+    "codigo": "Shower-Wall_Supply_Elbow-KOHLER-BEITOU-K-26310",
+    "archivo": "familias/sanitaria/Shower-Wall_Supply_Elbow-KOHLER-BEITOU-K-26310.rfa",
+    "categoria": "Red sanitaria",
+    "categoriaRevit": "Aparatos sanitarios",
+    "parametrica": true,
+    "imagen": "imagenes/producto/kohler-codo-pared.png",
+    "resumen": "Codo de suministro a muro para la ducha de mano.",
+    "descripcion": "Codo de suministro a muro para la ducha de mano. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Panel Thickness",
+        "Tipo"
+      ],
+      [
+        "Width",
+        "Tipo"
+      ],
+      [
+        "Height",
+        "Tipo"
+      ],
+      [
+        "Length",
+        "Tipo"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 770048,
+    "galeria": [],
+    "subcategoria": "Grifería y aparatos"
+  },
+  {
+    "id": "kohler-desague",
+    "nombre": "Desagüe clicker Kohler",
+    "codigo": "KOHLER_Desague_Clicker_K-37885-4",
+    "archivo": "familias/sanitaria/KOHLER_Desague_Clicker_K-37885-4.rfa",
+    "categoria": "Red sanitaria",
+    "categoriaRevit": "Accesorios de tuberías",
+    "parametrica": true,
+    "imagen": "imagenes/producto/kohler-desague.png",
+    "resumen": "Desagüe push (clicker) de 1-1/4\" para el lavamanos.",
+    "descripcion": "Desagüe push (clicker) de 1-1/4\" para el lavamanos. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Diámetro desagüe",
+        "Tipo"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 544768,
+    "galeria": [],
+    "subcategoria": "Grifería y aparatos"
+  },
+  {
+    "id": "genebre-sifon",
+    "nombre": "Sifón de botella extensible Genebre",
+    "codigo": "GENEBRE_1610_07_Sifon_Botella_Extensible",
+    "archivo": "familias/sanitaria/GENEBRE_1610_07_Sifon_Botella_Extensible.rfa",
+    "categoria": "Red sanitaria",
+    "categoriaRevit": "Accesorios de tuberías",
+    "parametrica": true,
+    "imagen": "imagenes/producto/genebre-sifon.png",
+    "resumen": "Sifón cromado de 1-1/4\" con extensiones vertical y horizontal ajustables.",
+    "descripcion": "Sifón cromado de 1-1/4\" con extensiones vertical y horizontal ajustables. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Altura_Instalacion",
+        "Ejemplar"
+      ],
+      [
+        "Altura_Extension_Vertical",
+        "Ejemplar"
+      ],
+      [
+        "Longitud_Extension_Horizontal",
+        "Ejemplar"
+      ],
+      [
+        "Distancia_Eje_Muro",
+        "Ejemplar (fórmula)"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 561152,
+    "galeria": [],
+    "subcategoria": "Grifería y aparatos"
+  },
+  {
+    "id": "grival-regulacion",
+    "nombre": "Llave de regulación Grival Moderna",
+    "codigo": "GRIVAL_Regulacion_Moderna_HM_1-2_719690001",
+    "archivo": "familias/sanitaria/GRIVAL_Regulacion_Moderna_HM_1-2_719690001.rfa",
+    "categoria": "Red sanitaria",
+    "categoriaRevit": "Accesorios de tuberías",
+    "parametrica": true,
+    "imagen": "imagenes/producto/grival-regulacion.png",
+    "resumen": "Llave de paso de 1/2\" cromada con escudo, para lavamanos y sanitario.",
+    "descripcion": "Llave de paso de 1/2\" cromada con escudo, para lavamanos y sanitario. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Altura de instalación",
+        "Ejemplar"
+      ],
+      [
+        "Diámetro nominal",
+        "Tipo"
+      ],
+      [
+        "Espesor escudo",
+        "Tipo"
+      ],
+      [
+        "Largo cubo",
+        "Tipo"
+      ],
+      [
+        "Longitud total",
+        "Tipo"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 761856,
+    "galeria": [],
+    "subcategoria": "Grifería y aparatos"
+  },
+  {
+    "id": "valvula-compuerta",
+    "nombre": "Válvula de compuerta 3/4\"",
+    "codigo": "707630001-Valvula-Compuerta-1-2P",
+    "archivo": "familias/sanitaria/707630001-Valvula-Compuerta-1-2P.rfa",
+    "categoria": "Red sanitaria",
+    "categoriaRevit": "Accesorios de tuberías",
+    "parametrica": true,
+    "imagen": "imagenes/producto/valvula-compuerta.png",
+    "resumen": "Válvula de corte de agua fría y caliente detrás del registro.",
+    "descripcion": "Válvula de corte de agua fría y caliente detrás del registro. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [
+      [
+        "Diámetro",
+        "Tipo"
+      ],
+      [
+        "Diametro 2",
+        "Tipo"
+      ],
+      [
+        "Longitud",
+        "Tipo"
+      ],
+      [
+        "Alto",
+        "Tipo"
+      ]
+    ],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 1572864,
+    "galeria": [],
+    "subcategoria": "Grifería y aparatos"
+  },
+  {
+    "id": "biar-lavamanos",
+    "nombre": "Lavamanos Biar 53 × 39",
+    "codigo": "118350004_BIM_Revit_LIBRE",
+    "archivo": "familias/sanitaria/118350004_BIM_Revit_LIBRE.rfa",
+    "categoria": "Red sanitaria",
+    "categoriaRevit": "Aparatos sanitarios",
+    "parametrica": true,
+    "imagen": "imagenes/producto/biar-lavamanos.png",
+    "resumen": "Lavamanos de sobreponer sobre el mesón de mármol.",
+    "descripcion": "Lavamanos de sobreponer sobre el mesón de mármol. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 917504,
+    "galeria": [],
+    "subcategoria": "Grifería y aparatos"
+  },
+  {
+    "id": "duravit-lavamanos",
+    "nombre": "Lavamanos Duravit DuraSquare",
+    "codigo": "DURAVIT_073245-DuraSquare-Hand-Rinse-Bathroom-Si",
+    "archivo": "familias/sanitaria/DURAVIT_073245-DuraSquare-Hand-Rinse-Bathroom-Si.rfa",
+    "categoria": "Red sanitaria",
+    "categoriaRevit": "Aparatos sanitarios",
+    "parametrica": true,
+    "imagen": "imagenes/producto/duravit-lavamanos.png",
+    "resumen": "Lavamanos de manos rectangular de las suites junior.",
+    "descripcion": "Lavamanos de manos rectangular de las suites junior. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
+    "medidas": [],
+    "parametros": [],
+    "materiales": [],
+    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
+    "revit": "2026",
+    "peso": 2539520,
+    "galeria": [],
+    "subcategoria": "Grifería y aparatos"
+  },
+  {
+    "parametrica": false,
+    "revit": "2026",
+    "peso": 544768,
+    "galeria": [],
+    "parametros": [],
+    "materiales": [],
+    "id": "sanitario-cisterna",
+    "nombre": "Sanitario con cisterna",
+    "codigo": "M_Sanitario - Cisterna",
+    "archivo": "familias/sanitaria/M_Sanitario - Cisterna.rfa",
+    "categoria": "Red sanitaria",
+    "subcategoria": "Aparatos sanitarios",
+    "categoriaRevit": "Aparatos sanitarios",
+    "imagen": "imagenes/producto/sanitario-cisterna.png",
+    "resumen": "Sanitario de piso con tanque, con conectores de agua fría y desagüe para la red sanitaria.",
+    "descripcion": "Aparato sanitario de Revit con conectores MEP (agua fría al tanque y descarga de aguas residuales), tipo «Privado - Vaciado mayor que 6,1 Lpf». En el modelo hay 13 unidades, una por baño.",
+    "medidas": [
+      [
+        "Alto",
+        "768 mm"
+      ],
+      [
+        "Huella",
+        "≈ 400 × 700 mm"
+      ]
+    ],
+    "uso": "Colocar en el piso del baño contra el muro; conectar el conector de desagüe a la tubería sanitaria y el de agua fría a la red de suministro."
+  },
+  {
+    "parametrica": false,
+    "revit": "2026",
+    "peso": 540672,
+    "galeria": [],
+    "parametros": [],
+    "materiales": [],
+    "id": "desague-suelo-rectangular",
+    "nombre": "Desagüe de piso rectangular",
+    "codigo": "M_Desagüe de suelo - Rectangular",
+    "archivo": "familias/sanitaria/M_Desagüe de suelo - Rectangular.rfa",
+    "categoria": "Red sanitaria",
+    "subcategoria": "Desagües",
+    "categoriaRevit": "Aparatos sanitarios",
+    "imagen": "imagenes/producto/desague-suelo-rectangular.png",
+    "resumen": "Sifón de piso con rejilla cuadrada de 125 × 125 mm y salida de 80 mm.",
+    "descripcion": "Desagüe de suelo para duchas y baños, tipo «Filtro 125 mm x 125 mm - Desagüe 80 mm», con conector de aguas residuales. En el modelo hay 12 unidades.",
+    "medidas": [
+      [
+        "Rejilla",
+        "125 × 125 mm"
+      ],
+      [
+        "Desagüe",
+        "Ø 80 mm"
+      ],
+      [
+        "Profundidad",
+        "175 mm"
+      ]
+    ],
+    "uso": "Familia basada en suelo: colocar sobre la placa del baño o la ducha y conectar la salida a la red sanitaria."
+  },
+  {
+    "id": "rociador-colgante-escudo",
+    "nombre": "Rociador colgante con escudo",
+    "codigo": "HLF-ROCIADOR COLGANTE ESCUDO",
+    "archivo": "familias/contraincendio/HLF-ROCIADOR COLGANTE ESCUDO.rfa",
+    "categoria": "Red contra incendio",
+    "categoriaRevit": "Rociadores",
+    "parametrica": false,
+    "revit": "2026",
+    "peso": 475136,
+    "imagen": "imagenes/producto/rociador.png",
+    "galeria": [
+      "imagenes/rociador_y_bala_desde_abajo.png"
+    ],
+    "resumen": "Rociador colgante con escudo redondo blanco y tapa protectora rojo-naranja con ranura, tal como está instalado en obra.",
+    "descripcion": "Modelado a partir de la foto de obra del hall de entrada. Se coloca al ras del cielo raso y lo perfora: el hueco de Ø50 mm queda tapado por el escudo de Ø78 mm y el niple cromado sube hacia la red de rociadores.",
+    "medidas": [
+      [
+        "Escudo",
+        "Ø 78 mm"
+      ],
+      [
+        "Cuelga bajo el cielo",
+        "58 mm"
+      ],
+      [
+        "Hueco en cielo raso",
+        "Ø 50 mm"
+      ],
+      [
+        "Niple",
+        "Ø 27 mm × 300 mm"
+      ]
+    ],
+    "parametros": [],
+    "materiales": [
+      "HLF-ROCIADOR ESCUDO BLANCO",
+      "HLF-ROCIADOR TAPA ROJA",
+      "HLF-ROCIADOR CUERPO CROMO",
+      "HLF-ROCIADOR COPA GRIS",
+      "HLF-ROCIADOR RANURA OSCURA"
+    ],
+    "uso": "No alojada. Origen = cara inferior del cielo raso. Colocar en el nivel con «Elevación desde el nivel» = altura del cielo y luego Modificar › Cortar geometría sobre el cielo para abrir el hueco.",
+    "subcategoria": "Protección contra incendio"
   },
   {
     "id": "rejilla-lineal-parametrica",
@@ -261,30 +1178,6 @@
     "uso": "No alojada. Colocar contra el muro y aplicar Cortar geometría sobre el muro para abrir el vano.",
     "revit": "2026",
     "peso": 548864,
-    "galeria": []
-  },
-  {
-    "id": "registro-valvulas",
-    "nombre": "Registro de válvulas 130 × 130",
-    "codigo": "HLF-REGISTRO VALVULAS 130x130",
-    "archivo": "familias/HLF-REGISTRO VALVULAS 130x130.rfa",
-    "categoria": "Baño · accesorios",
-    "categoriaRevit": "Modelos genéricos",
-    "parametrica": false,
-    "imagen": "imagenes/producto/registro.png",
-    "resumen": "Tapa de registro para las válvulas de corte del baño, empotrada en el enchape.",
-    "descripcion": "Registro de 130 × 130 mm frente a las válvulas de agua fría y caliente de cada baño. Corta el muro con un vacío sin adjuntar.",
-    "medidas": [
-      [
-        "Tapa",
-        "130 × 130 mm"
-      ]
-    ],
-    "parametros": [],
-    "materiales": [],
-    "uso": "No alojada. Colocar sobre la cara del enchape frente a las válvulas y Cortar geometría sobre el muro.",
-    "revit": "2026",
-    "peso": 536576,
     "galeria": []
   },
   {
@@ -516,499 +1409,6 @@
     "galeria": []
   },
   {
-    "id": "kohler-griferia-lavamanos",
-    "nombre": "Grifería de lavamanos Kohler Taut",
-    "codigo": "KOHLER_Taut_K-37885-4-CP",
-    "archivo": "familias/bano/KOHLER_Taut_K-37885-4-CP.rfa",
-    "categoria": "Grifería y aparatos",
-    "categoriaRevit": "Aparatos sanitarios",
-    "parametrica": true,
-    "imagen": "imagenes/producto/kohler-griferia-lavamanos.png",
-    "resumen": "Monocontrol de mesón con mangueras y desagüe que se ajustan al espesor del mesón.",
-    "descripcion": "Monocontrol de mesón con mangueras y desagüe que se ajustan al espesor del mesón. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
-    "medidas": [],
-    "parametros": [
-      [
-        "Espesor del mesón",
-        "Ejemplar"
-      ],
-      [
-        "Distancia desagüe",
-        "Ejemplar"
-      ],
-      [
-        "Profundidad desagüe",
-        "Ejemplar"
-      ],
-      [
-        "Alcance del caño",
-        "Tipo"
-      ],
-      [
-        "Altura total",
-        "Tipo"
-      ],
-      [
-        "Longitud mangueras",
-        "Tipo"
-      ]
-    ],
-    "materiales": [],
-    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
-    "revit": "2026",
-    "peso": 696320,
-    "galeria": []
-  },
-  {
-    "id": "kohler-mezclador-ducha",
-    "nombre": "Mezclador de ducha Kohler Pitch",
-    "codigo": "Shower-Shower_Trim-KOHLER-Pitch-K-TLS97077",
-    "archivo": "familias/bano/Shower-Shower_Trim-KOHLER-Pitch-K-TLS97077.rfa",
-    "categoria": "Grifería y aparatos",
-    "categoriaRevit": "Aparatos sanitarios",
-    "parametrica": true,
-    "imagen": "imagenes/producto/kohler-mezclador-ducha.png",
-    "resumen": "Placa y manija del mezclador de la ducha, en cromo o latón cepillado.",
-    "descripcion": "Placa y manija del mezclador de la ducha, en cromo o latón cepillado. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
-    "medidas": [],
-    "parametros": [
-      [
-        "Distance To Showerarm",
-        "Ejemplar"
-      ],
-      [
-        "Panel Thickness",
-        "Tipo"
-      ],
-      [
-        "Handle Clearance",
-        "Tipo"
-      ]
-    ],
-    "materiales": [],
-    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
-    "revit": "2026",
-    "peso": 917504,
-    "galeria": []
-  },
-  {
-    "id": "kohler-ducha-lluvia",
-    "nombre": "Ducha tipo lluvia Kohler Awaken",
-    "codigo": "Shower-Rainhead-KOHLER-Awaken-K-76464_LIBRE",
-    "archivo": "familias/bano/Shower-Rainhead-KOHLER-Awaken-K-76464_LIBRE.rfa",
-    "categoria": "Grifería y aparatos",
-    "categoriaRevit": "Aparatos sanitarios",
-    "parametrica": true,
-    "imagen": "imagenes/producto/kohler-ducha-lluvia.png",
-    "resumen": "Regadera tipo lluvia instalada bajo el cielo de la ducha.",
-    "descripcion": "Regadera tipo lluvia instalada bajo el cielo de la ducha. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
-    "medidas": [],
-    "parametros": [],
-    "materiales": [],
-    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
-    "revit": "2026",
-    "peso": 569344,
-    "galeria": []
-  },
-  {
-    "id": "kohler-codo-pared",
-    "nombre": "Codo de salida a muro Kohler Beitou",
-    "codigo": "Shower-Wall_Supply_Elbow-KOHLER-BEITOU-K-26310",
-    "archivo": "familias/bano/Shower-Wall_Supply_Elbow-KOHLER-BEITOU-K-26310.rfa",
-    "categoria": "Grifería y aparatos",
-    "categoriaRevit": "Aparatos sanitarios",
-    "parametrica": true,
-    "imagen": "imagenes/producto/kohler-codo-pared.png",
-    "resumen": "Codo de suministro a muro para la ducha de mano.",
-    "descripcion": "Codo de suministro a muro para la ducha de mano. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
-    "medidas": [],
-    "parametros": [
-      [
-        "Panel Thickness",
-        "Tipo"
-      ],
-      [
-        "Width",
-        "Tipo"
-      ],
-      [
-        "Height",
-        "Tipo"
-      ],
-      [
-        "Length",
-        "Tipo"
-      ]
-    ],
-    "materiales": [],
-    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
-    "revit": "2026",
-    "peso": 770048,
-    "galeria": []
-  },
-  {
-    "id": "kohler-desague",
-    "nombre": "Desagüe clicker Kohler",
-    "codigo": "KOHLER_Desague_Clicker_K-37885-4",
-    "archivo": "familias/bano/KOHLER_Desague_Clicker_K-37885-4.rfa",
-    "categoria": "Grifería y aparatos",
-    "categoriaRevit": "Accesorios de tuberías",
-    "parametrica": true,
-    "imagen": "imagenes/producto/kohler-desague.png",
-    "resumen": "Desagüe push (clicker) de 1-1/4\" para el lavamanos.",
-    "descripcion": "Desagüe push (clicker) de 1-1/4\" para el lavamanos. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
-    "medidas": [],
-    "parametros": [
-      [
-        "Diámetro desagüe",
-        "Tipo"
-      ]
-    ],
-    "materiales": [],
-    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
-    "revit": "2026",
-    "peso": 544768,
-    "galeria": []
-  },
-  {
-    "id": "genebre-sifon",
-    "nombre": "Sifón de botella extensible Genebre",
-    "codigo": "GENEBRE_1610_07_Sifon_Botella_Extensible",
-    "archivo": "familias/bano/GENEBRE_1610_07_Sifon_Botella_Extensible.rfa",
-    "categoria": "Grifería y aparatos",
-    "categoriaRevit": "Accesorios de tuberías",
-    "parametrica": true,
-    "imagen": "imagenes/producto/genebre-sifon.png",
-    "resumen": "Sifón cromado de 1-1/4\" con extensiones vertical y horizontal ajustables.",
-    "descripcion": "Sifón cromado de 1-1/4\" con extensiones vertical y horizontal ajustables. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
-    "medidas": [],
-    "parametros": [
-      [
-        "Altura_Instalacion",
-        "Ejemplar"
-      ],
-      [
-        "Altura_Extension_Vertical",
-        "Ejemplar"
-      ],
-      [
-        "Longitud_Extension_Horizontal",
-        "Ejemplar"
-      ],
-      [
-        "Distancia_Eje_Muro",
-        "Ejemplar (fórmula)"
-      ]
-    ],
-    "materiales": [],
-    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
-    "revit": "2026",
-    "peso": 561152,
-    "galeria": []
-  },
-  {
-    "id": "grival-regulacion",
-    "nombre": "Llave de regulación Grival Moderna",
-    "codigo": "GRIVAL_Regulacion_Moderna_HM_1-2_719690001",
-    "archivo": "familias/bano/GRIVAL_Regulacion_Moderna_HM_1-2_719690001.rfa",
-    "categoria": "Grifería y aparatos",
-    "categoriaRevit": "Accesorios de tuberías",
-    "parametrica": true,
-    "imagen": "imagenes/producto/grival-regulacion.png",
-    "resumen": "Llave de paso de 1/2\" cromada con escudo, para lavamanos y sanitario.",
-    "descripcion": "Llave de paso de 1/2\" cromada con escudo, para lavamanos y sanitario. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
-    "medidas": [],
-    "parametros": [
-      [
-        "Altura de instalación",
-        "Ejemplar"
-      ],
-      [
-        "Diámetro nominal",
-        "Tipo"
-      ],
-      [
-        "Espesor escudo",
-        "Tipo"
-      ],
-      [
-        "Largo cubo",
-        "Tipo"
-      ],
-      [
-        "Longitud total",
-        "Tipo"
-      ]
-    ],
-    "materiales": [],
-    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
-    "revit": "2026",
-    "peso": 761856,
-    "galeria": []
-  },
-  {
-    "id": "valvula-compuerta",
-    "nombre": "Válvula de compuerta 3/4\"",
-    "codigo": "707630001-Valvula-Compuerta-1-2P",
-    "archivo": "familias/bano/707630001-Valvula-Compuerta-1-2P.rfa",
-    "categoria": "Grifería y aparatos",
-    "categoriaRevit": "Accesorios de tuberías",
-    "parametrica": true,
-    "imagen": "imagenes/producto/valvula-compuerta.png",
-    "resumen": "Válvula de corte de agua fría y caliente detrás del registro.",
-    "descripcion": "Válvula de corte de agua fría y caliente detrás del registro. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
-    "medidas": [],
-    "parametros": [
-      [
-        "Diámetro",
-        "Tipo"
-      ],
-      [
-        "Diametro 2",
-        "Tipo"
-      ],
-      [
-        "Longitud",
-        "Tipo"
-      ],
-      [
-        "Alto",
-        "Tipo"
-      ]
-    ],
-    "materiales": [],
-    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
-    "revit": "2026",
-    "peso": 1572864,
-    "galeria": []
-  },
-  {
-    "id": "biar-lavamanos",
-    "nombre": "Lavamanos Biar 53 × 39",
-    "codigo": "118350004_BIM_Revit_LIBRE",
-    "archivo": "familias/bano/118350004_BIM_Revit_LIBRE.rfa",
-    "categoria": "Grifería y aparatos",
-    "categoriaRevit": "Aparatos sanitarios",
-    "parametrica": true,
-    "imagen": "imagenes/producto/biar-lavamanos.png",
-    "resumen": "Lavamanos de sobreponer sobre el mesón de mármol.",
-    "descripcion": "Lavamanos de sobreponer sobre el mesón de mármol. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
-    "medidas": [],
-    "parametros": [],
-    "materiales": [],
-    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
-    "revit": "2026",
-    "peso": 917504,
-    "galeria": []
-  },
-  {
-    "id": "duravit-lavamanos",
-    "nombre": "Lavamanos Duravit DuraSquare",
-    "codigo": "DURAVIT_073245-DuraSquare-Hand-Rinse-Bathroom-Si",
-    "archivo": "familias/bano/DURAVIT_073245-DuraSquare-Hand-Rinse-Bathroom-Si.rfa",
-    "categoria": "Grifería y aparatos",
-    "categoriaRevit": "Aparatos sanitarios",
-    "parametrica": true,
-    "imagen": "imagenes/producto/duravit-lavamanos.png",
-    "resumen": "Lavamanos de manos rectangular de las suites junior.",
-    "descripcion": "Lavamanos de manos rectangular de las suites junior. Versión usada en el modelo del hotel, ajustada para conectar con las redes de agua y desagüe.",
-    "medidas": [],
-    "parametros": [],
-    "materiales": [],
-    "uso": "Se coloca igual que en el modelo del hotel; revisa la altura de instalación en Propiedades.",
-    "revit": "2026",
-    "peso": 2539520,
-    "galeria": []
-  },
-  {
-    "id": "interruptor-triple-horizontal",
-    "nombre": "Interruptor triple gris grafito horizontal",
-    "codigo": "Triple_Switch_Black_Horizontal",
-    "archivo": "familias/electrico/Triple_Switch_Black_Horizontal.rfa",
-    "imagen": "imagenes/producto/interruptor-triple-horizontal.png",
-    "resumen": "Placa gris grafito de tres teclas con puntos LED, 120 × 80 mm.",
-    "medidas": [
-      [
-        "Placa",
-        "120 × 80 mm"
-      ]
-    ],
-    "parametros": [
-      [
-        "Width / Height",
-        "Tamaño de la placa (tipo)"
-      ],
-      [
-        "Depth",
-        "Profundidad (tipo)"
-      ],
-      [
-        "Rocker Length / Gap",
-        "Teclas (tipo)"
-      ],
-      [
-        "Frame Border / Margin",
-        "Marco (tipo)"
-      ],
-      [
-        "LED Spacing / Offset",
-        "Puntos LED (tipo)"
-      ],
-      [
-        "Bevel",
-        "Bisel (tipo)"
-      ]
-    ],
-    "categoria": "Eléctrico",
-    "categoriaRevit": "Aparatos eléctricos",
-    "parametrica": true,
-    "materiales": [],
-    "descripcion": "Placa negra de tres teclas con puntos LED, 120 × 80 mm. Familia propia basada en plano de trabajo; en el hotel va en la cabecera (junto a cada cama), en el hall de entrada y en el baño, en las mismas posiciones del modelo de redes.",
-    "uso": "Basada en plano de trabajo: colocar sobre la cara visible del muro (pintura, panel de cabecera o enchape) eligiendo \"Colocar en cara\".",
-    "revit": "2026",
-    "peso": 585728,
-    "galeria": []
-  },
-  {
-    "id": "interruptor-triple-vertical",
-    "nombre": "Interruptor triple gris grafito vertical",
-    "codigo": "Triple_Switch_Black_Vertical",
-    "archivo": "familias/electrico/Triple_Switch_Black_Vertical.rfa",
-    "imagen": "imagenes/producto/interruptor-triple-vertical.png",
-    "resumen": "Placa gris grafito de tres teclas con puntos LED, 80 × 120 mm.",
-    "medidas": [
-      [
-        "Placa",
-        "80 × 120 mm"
-      ]
-    ],
-    "parametros": [
-      [
-        "Width / Height",
-        "Tamaño de la placa (tipo)"
-      ],
-      [
-        "Depth",
-        "Profundidad (tipo)"
-      ],
-      [
-        "Rocker Length / Gap",
-        "Teclas (tipo)"
-      ],
-      [
-        "Frame Border / Margin",
-        "Marco (tipo)"
-      ],
-      [
-        "LED Spacing / Offset",
-        "Puntos LED (tipo)"
-      ],
-      [
-        "Bevel",
-        "Bisel (tipo)"
-      ]
-    ],
-    "categoria": "Eléctrico",
-    "categoriaRevit": "Aparatos eléctricos",
-    "parametrica": true,
-    "materiales": [],
-    "descripcion": "Placa negra de tres teclas con puntos LED, 80 × 120 mm. Familia propia basada en plano de trabajo; en el hotel va en la cabecera (junto a cada cama), en el hall de entrada y en el baño, en las mismas posiciones del modelo de redes.",
-    "uso": "Basada en plano de trabajo: colocar sobre la cara visible del muro (pintura, panel de cabecera o enchape) eligiendo \"Colocar en cara\".",
-    "revit": "2026",
-    "peso": 581632,
-    "galeria": []
-  },
-  {
-    "id": "toma-doble-horizontal",
-    "nombre": "Toma doble gris grafito horizontal",
-    "codigo": "Duplex_Outlet_Black_Horizontal",
-    "archivo": "familias/electrico/Duplex_Outlet_Black_Horizontal.rfa",
-    "imagen": "imagenes/producto/toma-doble-horizontal.png",
-    "resumen": "Toma doble en placa gris grafito, 120 × 80 mm.",
-    "medidas": [
-      [
-        "Placa",
-        "120 × 80 mm"
-      ]
-    ],
-    "parametros": [
-      [
-        "Ancho / Alto",
-        "Tamaño de la placa (tipo)"
-      ],
-      [
-        "Profundidad",
-        "Tipo"
-      ],
-      [
-        "Margen marco",
-        "Tipo"
-      ],
-      [
-        "Junta modulo",
-        "Tipo"
-      ],
-      [
-        "Bisel",
-        "Tipo"
-      ]
-    ],
-    "categoria": "Eléctrico",
-    "categoriaRevit": "Aparatos eléctricos",
-    "parametrica": true,
-    "materiales": [],
-    "descripcion": "Toma doble en placa negra, 120 × 80 mm. Familia propia basada en plano de trabajo; en el hotel va en la cabecera (junto a cada cama), en el hall de entrada y en el baño, en las mismas posiciones del modelo de redes.",
-    "uso": "Basada en plano de trabajo: colocar sobre la cara visible del muro (pintura, panel de cabecera o enchape) eligiendo \"Colocar en cara\".",
-    "revit": "2026",
-    "peso": 495616,
-    "galeria": []
-  },
-  {
-    "id": "toma-doble-vertical",
-    "nombre": "Toma doble gris grafito vertical",
-    "codigo": "Duplex_Outlet_Black_Vertical",
-    "archivo": "familias/electrico/Duplex_Outlet_Black_Vertical.rfa",
-    "imagen": "imagenes/producto/toma-doble-vertical.png",
-    "resumen": "Toma doble en placa gris grafito, 80 × 120 mm.",
-    "medidas": [
-      [
-        "Placa",
-        "80 × 120 mm"
-      ]
-    ],
-    "parametros": [
-      [
-        "Ancho / Alto",
-        "Tamaño de la placa (tipo)"
-      ],
-      [
-        "Profundidad",
-        "Tipo"
-      ],
-      [
-        "Margen marco",
-        "Tipo"
-      ],
-      [
-        "Junta modulo",
-        "Tipo"
-      ],
-      [
-        "Bisel",
-        "Tipo"
-      ]
-    ],
-    "categoria": "Eléctrico",
-    "categoriaRevit": "Aparatos eléctricos",
-    "parametrica": true,
-    "materiales": [],
-    "descripcion": "Toma doble en placa negra, 80 × 120 mm. Familia propia basada en plano de trabajo; en el hotel va en la cabecera (junto a cada cama), en el hall de entrada y en el baño, en las mismas posiciones del modelo de redes.",
-    "uso": "Basada en plano de trabajo: colocar sobre la cara visible del muro (pintura, panel de cabecera o enchape) eligiendo \"Colocar en cara\".",
-    "revit": "2026",
-    "peso": 495616,
-    "galeria": []
-  },
-  {
     "id": "minibar-acolchado",
     "nombre": "Minibar acolchado con cubierta de mármol",
     "codigo": "HLF-MOB ME-02 Minibar Acolchado Curvo",
@@ -1036,130 +1436,6 @@
     "uso": "Basada en nivel. Va en el nicho del bar, entre el closet y el muro del hall, con espejo de piso a dintel detrás.",
     "revit": "2026",
     "peso": 970752,
-    "galeria": []
-  },
-  {
-    "id": "toma-datos-tv",
-    "nombre": "Toma de datos TV (coaxial + red) gris",
-    "codigo": "HLF-TOMA DATOS TV GRIS",
-    "archivo": "familias/electrico/HLF-TOMA DATOS TV GRIS.rfa",
-    "categoria": "Eléctrico",
-    "categoriaRevit": "Dispositivos de datos",
-    "parametrica": true,
-    "imagen": "imagenes/producto/toma-datos-tv.png",
-    "resumen": "Placa gris grafito con conector coaxial tipo F y puerto de red, detrás del TV.",
-    "descripcion": "Modelada según la foto de obra: placa gris grafito de 120 × 80 mm con módulo central, puerto de red redondo, conector coaxial F cromado y etiqueta. Va detrás del TV, bajo el soporte, junto a la toma doble.",
-    "medidas": [
-      [
-        "Placa",
-        "120 × 80 × 8 mm"
-      ],
-      [
-        "Conector F",
-        "sobresale 13 mm"
-      ]
-    ],
-    "parametros": [
-      [
-        "Ancho",
-        "Tipo"
-      ],
-      [
-        "Alto",
-        "Tipo"
-      ],
-      [
-        "Material placa",
-        "Tipo"
-      ]
-    ],
-    "materiales": [
-      "HLF-PLACA GRIS GRAFITO",
-      "HLF-PLACA MODULO GRIS",
-      "HLF-PLACA PUERTO NEGRO",
-      "HLF-PLACA CONECTOR CROMO"
-    ],
-    "uso": "Basada en plano de trabajo (sin «Siempre vertical»): Colocar en cara del muro o panel; el puerto de red queda a la izquierda.",
-    "revit": "2026",
-    "peso": 475136,
-    "galeria": []
-  },
-  {
-    "id": "lampara-lectura-laton",
-    "nombre": "Lámpara de lectura LED en latón",
-    "codigo": "HLF-LAMPARA LECTURA LED LATON",
-    "archivo": "familias/HLF-LAMPARA LECTURA LED LATON.rfa",
-    "categoria": "Iluminación",
-    "categoriaRevit": "Luminarias",
-    "parametrica": false,
-    "imagen": "imagenes/producto/lampara-lectura-laton.png",
-    "resumen": "Lector LED de cabecero: disco de latón cepillado a muro y brazo cilíndrico hacia abajo.",
-    "descripcion": "Según la foto de obra: va en el panel del cabecero, encima del aplique y del lado de la cama, unos 35 cm sobre el interruptor. Basada en plano de trabajo.",
-    "medidas": [
-      [
-        "Disco a muro",
-        "Ø 64 mm"
-      ],
-      [
-        "Brazo",
-        "Ø 16 × 104 mm"
-      ],
-      [
-        "Sobresale",
-        "30 mm"
-      ],
-      [
-        "Altura en 215",
-        "1.10 m al centro del disco"
-      ]
-    ],
-    "parametros": [],
-    "materiales": [
-      "HLF-LATON CEPILLADO",
-      "HLF-LENTE LED BLANCO"
-    ],
-    "uso": "Colocar en la cara del panel del cabecero con dirección de referencia horizontal; el brazo queda hacia abajo.",
-    "revit": "2026",
-    "peso": 458752,
-    "galeria": []
-  },
-  {
-    "id": "aplique-cabecero-laton",
-    "nombre": "Aplique de cabecero en latón",
-    "codigo": "HLF-APLIQUE CABECERO LATON",
-    "archivo": "familias/HLF-APLIQUE CABECERO LATON.rfa",
-    "categoria": "Iluminación",
-    "categoriaRevit": "Luminarias",
-    "parametrica": false,
-    "imagen": "imagenes/hab215_cabecero_mesa_noche.png",
-    "resumen": "Aplique de muro: disco de latón, brazo y pantalla cónica ancha de latón cepillado.",
-    "descripcion": "Según la foto de obra (reemplaza la lámpara colgante): disco Ø104 a muro, brazo de 160 mm y varilla que baja a una pantalla cónica Ø280 con difusor blanco. Va centrado sobre el par interruptor + toma de cada mesa de noche.",
-    "medidas": [
-      [
-        "Disco",
-        "Ø 104 mm"
-      ],
-      [
-        "Pantalla",
-        "Ø 280 mm"
-      ],
-      [
-        "Sobresale",
-        "≈ 300 mm"
-      ],
-      [
-        "Altura en 215",
-        "0.99 m al centro del disco"
-      ]
-    ],
-    "parametros": [],
-    "materiales": [
-      "HLF-LATON CEPILLADO",
-      "HLF-LENTE LED BLANCO"
-    ],
-    "uso": "Basada en plano de trabajo: colocar en la cara del panel del cabecero con dirección de referencia horizontal.",
-    "revit": "2026",
-    "peso": 458752,
     "galeria": []
   },
   {
@@ -1301,38 +1577,6 @@
       "HLF-CROMO BRILLANTE"
     ],
     "uso": "Basada en plano de trabajo: colocar en la cara frontal del mesón, centrado con el lavamanos.",
-    "revit": "2026",
-    "peso": 458752,
-    "galeria": []
-  },
-  {
-    "id": "tv-led-55-pared",
-    "nombre": "TV LED 55\" de pared",
-    "codigo": "HLF-TV LED 55 PARED",
-    "archivo": "familias/HLF-TV LED 55 PARED.rfa",
-    "categoria": "Habitación · equipos",
-    "categoriaRevit": "Equipos eléctricos",
-    "parametrica": false,
-    "imagen": "imagenes/producto/tv-led-55-pared.png",
-    "resumen": "Televisor delgado 1232 × 712 mm, marco negro mate, pantalla negra brillante y soporte de pared de 35 mm.",
-    "descripcion": "Según la foto de obra: va sobre el panel de madera, frente a las camas. El soporte lo separa del panel, así no choca con la toma de datos.",
-    "medidas": [
-      [
-        "Pantalla",
-        "1232 × 712 mm"
-      ],
-      [
-        "Fondo total",
-        "83 mm (soporte 35 mm)"
-      ]
-    ],
-    "parametros": [],
-    "materiales": [
-      "HLF-TV MARCO NEGRO MATE",
-      "HLF-TV PANTALLA NEGRA BRILLANTE",
-      "HLF-TV SOPORTE ACERO NEGRO"
-    ],
-    "uso": "Basada en plano de trabajo: colocar en la cara del muro o panel.",
     "revit": "2026",
     "peso": 458752,
     "galeria": []

@@ -2,7 +2,20 @@
 
 **Catálogo para ver y descargar las familias:** https://alejagoguti-cpu.github.io/HLF-familias-MEP/
 
-Para agregar una familia: copia el .rfa en `familias/`, su foto en `imagenes/producto/` y añade su ficha en `data/familias.json`.
+Para agregar una familia: copia el .rfa en la carpeta de su especialidad dentro de `familias/`, su foto en `imagenes/producto/` y añade su ficha en `data/familias.json`.
+
+## Familias por especialidad
+
+| Carpeta | Especialidad | Familias |
+|---|---|---|
+| `familias/electrica/` | Red eléctrica | Tablero eléctrico central, breaker termomagnético, caja de paso galvanizada 4×4, tomas dobles (horizontal/vertical), interruptores triples (horizontal/vertical), toma de datos/TV, bala LED empotrada, lámpara de lectura, aplique de cabecero, lámpara de esferas del hall, TV LED 55", TV pantalla plana 47" |
+| `familias/sanitaria/` | Red sanitaria | Sanitario con cisterna, desagüe de piso rectangular, lavamanos (Biar, Duravit), grifería Kohler (lavamanos, mezclador, ducha lluvia, codo de pared), desagüe clicker Kohler, sifón botella Genebre, regulación Grival, válvula de compuerta ½", registro de válvulas 130×130 |
+| `familias/contraincendio/` | Red contra incendio | Rociador colgante con escudo |
+| `familias/bano/` y `familias/` | Accesorios, climatización y mobiliario | Nichos, espejos, toallero, portarrollos, gancho, mesón, división de ducha, rejilla lineal, termostato, cortina, minibar, mesa de noche |
+
+Las familias nuevas se exportaron directamente del modelo `HLF_P2-P6.rvt` con `scripts/exportar_familias_mep.py`. Las fotos se tomaron aislando una instancia en el proyecto con `scripts/fotos_producto_desde_proyecto.py`.
+
+> Los gabinetes de alarma de incendio (Altronix) del modelo son *DirectShape*, no familias, así que no se pueden descargar como .rfa.
 
 Familias creadas para el gemelo digital del **Hotel La Fontana – Piso 2** (`HLF_P2-P6.rvt`), modeladas según las fotos de obra y los renders de diseño. Todas se colocan **al ras del cielo raso y lo perforan**, igual que en la construcción real.
 
@@ -12,8 +25,8 @@ Familias creadas para el gemelo digital del **Hotel La Fontana – Piso 2** (`HL
 
 | Archivo | Categoría | Qué es | Medidas |
 |---|---|---|---|
-| `familias/HLF-ROCIADOR COLGANTE ESCUDO.rfa` | Rociadores | Rociador colgante con escudo redondo blanco y tapa protectora roja-naranja con ranura (como en obra) | Escudo Ø78 mm · cuelga 58 mm · hueco en cielo Ø50 mm · niple cromado Ø27 hacia la red |
-| `familias/HLF-BALA LED EMPOTRADA.rfa` | Luminarias | Bala LED empotrada: aro blanco, reflector gris escalonado hundido y lámpara al fondo | Aro Ø100 mm (2 mm bajo el cielo) · abertura Ø62 · profundidad 75 mm · hueco en cielo Ø64 mm |
+| `familias/contraincendio/HLF-ROCIADOR COLGANTE ESCUDO.rfa` | Rociadores | Rociador colgante con escudo redondo blanco y tapa protectora roja-naranja con ranura (como en obra) | Escudo Ø78 mm · cuelga 58 mm · hueco en cielo Ø50 mm · niple cromado Ø27 hacia la red |
+| `familias/electrica/HLF-BALA LED EMPOTRADA.rfa` | Luminarias | Bala LED empotrada: aro blanco, reflector gris escalonado hundido y lámpara al fondo | Aro Ø100 mm (2 mm bajo el cielo) · abertura Ø62 · profundidad 75 mm · hueco en cielo Ø64 mm |
 | `familias/HLF-MOB ESP-03 Espejo Piso Cornisa.rfa` | Modelos genéricos | Espejo rectangular de piso a cornisa con marco negro delgado (como el render de la habitación twin), **paramétrico** | Parámetros de ejemplar: **Ancho**, **Alto**, **Altura base**, **Ancho marco**, **Fondo marco**, **Espesor espejo**; de tipo: Material marco / Material espejo. Geometría amarrada a planos de referencia (14 alineaciones, 10 cotas) |
 | `familias/HLF-REJILLA LINEAL PARAMETRICA.rfa` | Terminales de aire | Rejilla lineal de lamas horizontales, **paramétrica** | Parámetros de ejemplar **Largo** y **Alto** (medida total del marco); las lamas se reparten solas |
 

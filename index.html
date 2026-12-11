@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HLF Biblioteca BIM</title>
-<meta name="description" content="Familias Revit del gemelo digital del Hotel La Fontana: rociadores, iluminación, climatización y mobiliario, listas para descargar.">
+<meta name="description" content="Familias Revit del gemelo digital del Hotel La Fontana por especialidad: red eléctrica, red sanitaria y red contra incendio, más climatización y mobiliario, listas para descargar.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
@@ -145,12 +145,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div id="catalog">
     <div class="hero">
       <h1>Familias Revit hechas para el hotel, listas para descargar</h1>
-      <p>Cielo raso, baño, grifería y mobiliario modelados a partir de las fotos de obra y los renders de diseño. Se instalan como en la construcción real (perforan el cielo o el muro) y las paramétricas cambian de medida desde Propiedades.</p>
+      <p>Organizadas por especialidad: <b>red eléctrica</b>, <b>red sanitaria</b> y <b>red contra incendio</b>, más climatización, accesorios y mobiliario. Modeladas a partir de las fotos de obra y los renders de diseño. Se instalan como en la construcción real (perforan el cielo o el muro) y las paramétricas cambian de medida desde Propiedades.</p>
       <div class="stats" id="stats"></div>
     </div>
     <div class="layout">
       <aside>
-        <h3>Categoría</h3>
+        <h3>Especialidad</h3>
         <div class="filters" id="filters"></div>
         <label class="toggle"><input type="checkbox" id="onlyParam"> Solo paramétricas</label>
       </aside>
@@ -198,7 +198,7 @@ function init(){
 function render(){
   const q=$('#q').value.trim().toLowerCase(), only=$('#onlyParam').checked;
   const list=DATA.filter(f=>(cat==='Todas'||f.categoria===cat)&&(!only||f.parametrica)&&
-    (!q||[f.nombre,f.codigo,f.categoria,f.categoriaRevit,f.resumen].join(' ').toLowerCase().includes(q)));
+    (!q||[f.nombre,f.codigo,f.categoria,f.subcategoria||'',f.categoriaRevit,f.resumen].join(' ').toLowerCase().includes(q)));
   $('#count').textContent=list.length+(list.length===1?' familia':' familias');
   $('#grid').innerHTML=list.length?list.map(card).join(''):'<div class="empty">No hay familias con ese filtro.</div>';
 }
