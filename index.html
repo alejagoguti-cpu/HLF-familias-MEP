@@ -137,6 +137,22 @@ header.top{position:relative;background:#f8f8f4;backdrop-filter:none;border-bott
 .detail{padding-top:36px}.back{font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:28px}.dgrid{gap:60px}.viewer{border-radius:0;background:#e9eae4}.viewer img{mix-blend-mode:multiply}.viewer.photo img{mix-blend-mode:normal}.thumbs button{border-radius:0}.info h1{font-weight:500;font-size:clamp(34px,4vw,55px);letter-spacing:-.035em}.code{border-radius:0}.actions{border-radius:0;padding:20px}.tags span,.note{border-radius:0}section.block h3{letter-spacing:.13em;font-size:10px}footer{background:#30372f;color:#c8cdc3;border:0;padding:29px 0;font-size:11px}footer a{text-underline-offset:4px}
 @media(max-width:860px){.layout{grid-template-columns:1fr;gap:20px}.filters{border:0;gap:6px}.filters button{border:1px solid var(--line);padding:8px 11px;background:transparent}.filters button[aria-pressed="true"]{background:#30372f;color:white}.filters button[aria-pressed="true"]:before{display:none}.hero:after,.hero:before{right:-100px;opacity:.5}.dgrid{grid-template-columns:1fr;gap:30px}}
 @media(max-width:560px){.wrap{padding-left:20px;padding-right:20px}.top .wrap{height:auto;padding-top:15px;padding-bottom:15px}.brand span{font-size:9px}.search{max-width:none}.hero{margin-top:15px;padding:31px 24px;min-height:0}.hero h1{font-size:38px}.hero p{font-size:12px}.stats{gap:16px 0}.stats div{padding-right:15px;margin-right:15px}.stats b{font-size:16px}.layout{padding-top:30px}.grid{grid-template-columns:1fr 1fr;gap:22px 12px}.card .body{padding:12px 0 0}.card h2{font-size:16px}.card p{display:none}.meta .dl{display:none}.bar{font-size:9px}.thumb img{width:88%;height:88%}}
+
+/* Interactive architectural study */
+.hero{isolation:isolate;--mx:50%;--my:50%;--rx:0deg;--ry:0deg;--tx:0px;--ty:0px}
+.hero:before,.hero:after{display:none}
+.hero::before{display:block;inset:0;width:auto;height:auto;transform:none;border:0;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(216,225,199,.16),transparent 72%);z-index:0;opacity:1;transition:opacity .3s;pointer-events:none}
+.hero-art{position:absolute;inset:-30% -2% -30% 48%;z-index:0;perspective:850px;pointer-events:none;opacity:.85}
+.hero-art svg{width:100%;height:100%;overflow:visible;transform:translate(var(--tx),var(--ty)) rotateX(var(--rx)) rotateY(var(--ry));transform-origin:center;transition:transform .16s ease-out;filter:drop-shadow(0 18px 26px rgba(0,0,0,.12))}
+.hero-art .fine{stroke:#d8dfce;stroke-opacity:.23;fill:none;stroke-width:.8}
+.hero-art .accent-line{stroke:#d8dfce;stroke-opacity:.55;fill:none;stroke-width:1}
+.hero-art .plane{fill:#d8dfce;fill-opacity:.035;stroke:#d8dfce;stroke-opacity:.2;stroke-width:.8}
+.hero-art .node{fill:#d8dfce;fill-opacity:.7}
+.hero .eyebrow,.hero h1,.hero p,.hero .stats{position:relative;z-index:1}
+.hero-hint{position:absolute;right:26px;bottom:21px;z-index:1;color:#bdc7b5;font-size:9px;letter-spacing:.14em;text-transform:uppercase;pointer-events:none}
+@media(max-width:860px){.hero-art{left:48%;opacity:.5}.hero-hint{display:none}}
+@media(max-width:560px){.hero-art{left:38%;opacity:.27}.hero::before{opacity:.65}}
+@media(prefers-reduced-motion:reduce){.hero-art svg{transition:none;transform:none}.hero-hint{display:none}}
 </style>
 </head>
 <body>
@@ -156,6 +172,24 @@ header.top{position:relative;background:#f8f8f4;backdrop-filter:none;border-bott
 <main class="wrap">
   <div id="catalog">
     <div class="hero">
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 720 440" preserveAspectRatio="xMidYMid meet">
+          <g class="fine">
+            <path d="M75 240L340 90 650 230 385 386Z M75 240V300L385 445V386 M385 386L650 230V290L385 445"/>
+            <path d="M118 215L427 355 M163 190L472 330 M208 165L517 305 M253 140L562 280 M298 115L607 255"/>
+            <path d="M128 265L393 115 M180 289L445 139 M232 313L497 163 M284 337L549 187 M336 361L601 211"/>
+            <path d="M210 90V325 M340 35V280 M470 100V345 M600 165V306"/>
+            <path d="M132 122L442 265 M132 122L132 145 M442 265L442 288 M132 133L442 276"/>
+            <path d="M192 85L502 227 M192 85L192 108 M502 227L502 250 M192 96L502 238"/>
+          </g>
+          <path class="plane" d="M229 195L363 119 514 188 380 264Z"/>
+          <path class="plane" d="M229 213L363 137 514 206 380 282Z"/>
+          <path class="accent-line" d="M229 195L363 119 514 188 380 264Z M229 195V213L380 282V264 M380 282L514 206V188"/>
+          <path class="fine" d="M263 176L414 245 M296 157L447 226 M330 138L480 207 M267 229L401 153 M305 246L439 171 M343 264L477 188"/>
+          <g class="node"><circle cx="229" cy="195" r="2.5"/><circle cx="363" cy="119" r="2.5"/><circle cx="514" cy="188" r="2.5"/><circle cx="380" cy="264" r="2.5"/></g>
+        </svg>
+      </div>
+      <span class="hero-hint" aria-hidden="true">Mueve el cursor ↗</span>
       <div class="eyebrow">Hotel La Fontana / Biblioteca digital</div>
       <h1>Una biblioteca pensada para construir.</h1>
       <p>Explora las familias Revit del gemelo digital del Hotel La Fontana. Una colección organizada por especialidad, diseñada para acompañar cada detalle del proyecto.</p>
@@ -256,6 +290,18 @@ function route(){
     document.querySelectorAll('.thumbs button').forEach(x=>x.setAttribute('aria-current',x===b));});
 }
 window.addEventListener('hashchange',route);
+const hero=document.querySelector('.hero');
+const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+function resetHero(){['--mx','--my','--rx','--ry','--tx','--ty'].forEach(v=>hero.style.removeProperty(v));}
+hero.addEventListener('pointermove',e=>{
+  if(motion.matches || e.pointerType==='touch')return;
+  const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+  hero.style.setProperty('--mx',(x*100)+'%');hero.style.setProperty('--my',(y*100)+'%');
+  hero.style.setProperty('--ry',((x-.5)*12)+'deg');hero.style.setProperty('--rx',((.5-y)*9)+'deg');
+  hero.style.setProperty('--tx',((x-.5)*20)+'px');hero.style.setProperty('--ty',((y-.5)*14)+'px');
+});
+hero.addEventListener('pointerleave',resetHero);
+motion.addEventListener?.('change',resetHero);
 </script>
 </body>
 </html>
