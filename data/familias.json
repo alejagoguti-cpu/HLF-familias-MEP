@@ -2060,5 +2060,179 @@
                            "Acero inoxidable cepillado"
                        ],
         "uso":  "Instalar horizontalmente bajo el nicho de ducha a Z = +1.05 m."
+    },
+    {
+        "id":  "sanitario-kohler-one-piece-lod500",
+        "nombre":  "Sanitario KOHLER One-Piece LOD 500",
+        "codigo":  "HLF-SANITARIO KOHLER ONE-PIECE LOD500",
+        "archivo":  "familias/sanitaria/HLF-SANITARIO KOHLER ONE-PIECE LOD500.rfa",
+        "categoria":  "Red hidrosanitaria",
+        "categoriaRevit":  "Aparatos sanitarios",
+        "parametrica":  false,
+        "revit":  "2026",
+        "peso":  581632,
+        "imagen":  "imagenes/producto/sanitario_kohler_lod500.png",
+        "galeria":  [
+                        "imagenes/producto/sanitario_kohler_lod500.png"
+                    ],
+        "resumen":  "Sanitario One-Piece KOHLER esculpido LOD 500 en porcelana blanca brillante con botón doble descarga cromado. Gira 90° con barra espaciadora.",
+        "descripcion":  "Familia cargable nativa de Revit (Aparatos sanitarios) con controles de volteo horizontal y vertical para rotar 90° con barra espaciadora.",
+        "medidas":  [
+                        [
+                            [
+                                "Ancho",
+                                "376 mm"
+                            ]
+                        ],
+                        [
+                            "Largo",
+                            "673 mm"
+                        ],
+                        [
+                            "Alto total",
+                            "750 mm"
+                        ]
+                    ],
+        "parametros":  [
+
+                       ],
+        "materiales":  [
+                           "HLF-Porcelana Blanca Brillante",
+                           "HLF-Cromo Pulido"
+                       ],
+        "uso":  "Basada en nivel (OneLevelBased). Origen en centro en planta; girar 90° con barra espaciadora.",
+        "subcategoria":  "Aparatos sanitarios"
+    },
+    {
+        "id":  "papelera-blanca-pedal-bano-lod500",
+        "nombre":  "Papelera blanca de pedal baño LOD 500",
+        "codigo":  "HLF-PAPELERA BLANCA PEDAL BAÑO LOD500",
+        "archivo":  "familias/sanitaria/HLF-PAPELERA BLANCA PEDAL BAÑO LOD500.rfa",
+        "categoria":  "Red hidrosanitaria",
+        "categoriaRevit":  "Aparatos sanitarios",
+        "parametrica":  false,
+        "revit":  "2026",
+        "peso":  491520,
+        "imagen":  "imagenes/producto/sanitario_kohler_lod500.png",
+        "galeria":  [
+                        "imagenes/producto/sanitario_kohler_lod500.png"
+                    ],
+        "resumen":  "Papelera ovalada blanca satinada con base negra, bisagra trasera y pedal cromado. Gira 90° con barra espaciadora.",
+        "descripcion":  "Accesorio de baño LOD 500 en categoría Aparatos sanitarios con controles de volteo para giro rápido de 90° con barra espaciadora.",
+        "medidas":  [
+                        [
+                            [
+                                "Ancho",
+                                "180 mm"
+                            ]
+                        ],
+                        [
+                            "Fondo",
+                            "220 mm"
+                        ],
+                        [
+                            "Alto",
+                            "286 mm"
+                        ]
+                    ],
+        "parametros":  [
+
+                       ],
+        "materiales":  [
+                           "HLF-Blanco Satinado",
+                           "HLF-Negro Mate",
+                           "HLF-Cromo Pulido"
+                       ],
+        "uso":  "Basada en nivel. Colocar junto al sanitario y girar 90° con barra espaciadora.",
+        "subcategoria":  "Accesorios de baño"
+    },
+    {
+        "id":  "portapapel-cromo-bano-lod500",
+        "nombre":  "Portapapel higiénico cromo LOD 500",
+        "codigo":  "HLF-PORTAPAPEL CROMO BAÑO LOD500",
+        "archivo":  "familias/sanitaria/HLF-PORTAPAPEL CROMO BAÑO LOD500.rfa",
+        "categoria":  "Red hidrosanitaria",
+        "categoriaRevit":  "Aparatos sanitarios",
+        "parametrica":  false,
+        "revit":  "2026",
+        "peso":  462848,
+        "imagen":  "imagenes/producto/sanitario_kohler_lod500.png",
+        "galeria":  [
+                        "imagenes/producto/sanitario_kohler_lod500.png"
+                    ],
+        "resumen":  "Portapapel higiénico angular en cromo pulido LOD 500. Gira 90° con barra espaciadora.",
+        "descripcion":  "Accesorio de baño en categoría Aparatos sanitarios con controles de giro de 90° con barra espaciadora.",
+        "medidas":  [
+                        [
+                            [
+                                "Ancho barra",
+                                "148 mm"
+                            ]
+                        ],
+                        [
+                            "Proyección",
+                            "82 mm"
+                        ],
+                        [
+                            "Roseta",
+                            "50 x 50 mm"
+                        ]
+                    ],
+        "parametros":  [
+
+                       ],
+        "materiales":  [
+                           "HLF-Cromo Pulido"
+                       ],
+        "uso":  "Basada en nivel con elevación desde nivel (~650 mm). Girar 90° con barra espaciadora.",
+        "subcategoria":  "Accesorios de baño"
+    },
+    {
+        "id":  "extractor-silent-100-design-3c-lod500",
+        "nombre":  "Extractor S\u0026P SILENT-100 DESIGN 3C LOD 500",
+        "codigo":  "HLF-EXT EXTRACTOR SILENT-100 DESIGN 3C LOD500",
+        "archivo":  "familias/hvac/HLF-EXT EXTRACTOR SILENT-100 DESIGN 3C LOD500.rfa",
+        "categoria":  "Ventilación / HVAC",
+        "categoriaRevit":  "Equipos mecánicos",
+        "parametrica":  false,
+        "revit":  "2026",
+        "peso":  462848,
+        "imagen":  "imagenes/producto/extractor_silent100_design_3c.png",
+        "galeria":  [
+                        "imagenes/producto/extractor_silent100_design_3c.png"
+                    ],
+        "resumen":  "Extractor de baño S\u0026P SILENT-100 DESIGN 3C (188x188 mm) con tapa flotante blanca, banda azul, cuello Ø98.9 mm y conector de ducto de extracción Ø100 mm.",
+        "descripcion":  "Modelado con dimensiones exactas de ficha técnica S\u0026P SILENT-100 DESIGN 3C. Incluye conector circular de extracción Ø100 mm y controles de giro 90° con barra espaciadora.",
+        "medidas":  [
+                        [
+                            [
+                                "Panel frontal",
+                                "188 x 188 mm"
+                            ]
+                        ],
+                        [
+                            "Proyección bajo cielo",
+                            "45 mm"
+                        ],
+                        [
+                            "Ducto trasero",
+                            "Ø 98.9 mm x 84.6 mm"
+                        ],
+                        [
+                            "Profundidad total",
+                            "129.5 mm"
+                        ]
+                    ],
+        "parametros":  [
+
+                       ],
+        "materiales":  [
+                           "HLF-ABS Blanco S\u0026P",
+                           "HLF-ABS Oscuro Rejilla",
+                           "HLF-S\u0026P Azul Design",
+                           "HLF-ABS Gris Ducto"
+                       ],
+        "uso":  "Colocar en cielo raso detrás de la bala LED del sanitario (Elevación desde nivel = altura del cielo). Conectar ducto de extracción Ø100 mm y girar 90° con barra espaciadora.",
+        "subcategoria":  "Extractores"
     }
 ]
